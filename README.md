@@ -8,7 +8,7 @@ contact form.
 
 ## Status (2026-10-21)
 
-- **Live:** https://abdulmajidkhan-portfolio.web.app — deployed from `main` by GitHub Actions.
+- **Live:** https://abdulmajid.uz — deployed from `main` by GitHub Actions.
 - **Contact form backend is not deployed yet** (Cloud Function). A Blaze-free path is wired in:
   set the `CONTACT_URL` Variable to the Cloudflare Worker `/contact` URL (docs/FIREBASE.md).
 - (Cloud Function status:) The project is on the Spark plan
