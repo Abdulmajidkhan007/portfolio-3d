@@ -157,7 +157,7 @@ export const content: SiteContent = {
       tags: ['React 19', 'Three.js', 'GSAP', 'Tailwind v4'],
       image: '/images/projects/project-6.svg',
       imageHd: '/images/projects/project-6.webp',
-      live: 'https://abdulmajidkhan-portfolio.web.app',
+      live: 'https://abdulmajid.uz',
       details: `${DOCS}/portfolio-3d.md`,
       year: 2026,
     },

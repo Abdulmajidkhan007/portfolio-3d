@@ -27,7 +27,7 @@ describe('rezyume', () => {
 
   it('Telegram va portfolio havolasi bor', () => {
     expect(html).toContain('https://t.me/abdulmajid_sharipov')
-    expect(html).toContain('https://abdulmajidkhan-portfolio.web.app')
+    expect(html).toContain('https://abdulmajid.uz')
   })
 
   it('botlar soni saytdagi raqam bilan bir xil', () => {
