@@ -60,6 +60,9 @@ export const en: Dictionary = {
     app: 'Get the app',
     code: 'Code',
     gitlab: 'GitLab',
+    private: 'Private',
+    privateNote:
+      'Most of my projects are commercial products, so their repositories are private to protect the code. Code is available to employers on request.',
     details: 'Details',
     featured: 'Featured',
     empty: 'No projects in this category.',

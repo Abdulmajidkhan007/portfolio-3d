@@ -135,6 +135,12 @@ export default function ProjectCard({ project, index }: { project: Project; inde
                 <span aria-hidden>↗</span>
               </a>
             )}
+            {project.private && (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-0.5 font-mono text-[11px] text-muted">
+                <span aria-hidden>🔒</span>
+                {t.projects.private}
+              </span>
+            )}
             {project.gitlab && (
               <a
                 href={project.gitlab}

@@ -80,6 +80,7 @@ export const content: SiteContent = {
   projects: [
     {
       id: 'atoyo',
+      private: true,
       title: 'ATOYO Santexnika',
       description: {
         uz: 'Qoʻqondagi santexnika doʻkoni uchun e-commerce: sayt, Android ilova, desktop, iOS (PWA), Telegram bot, admin panel va doʻkon TV ekrani bitta bazada. AI: Gemini rasm tahlili va katalog kartochkasi, Anthropic tavsifi, uz→en/ru tarjima. Ombor va hisobot, optom kabinet, Excel import. ~500 mahsulot, doʻkonda ishlatilgan; 2026-yil oktabrda toʻxtatilgan.',
@@ -97,6 +98,7 @@ export const content: SiteContent = {
     },
     {
       id: 'memory-game',
+      private: true,
       title: 'Memory Game',
       description: {
         uz: 'Xotira oʻyini: veb (PWA) va Android, bitta umumiy oʻyin dvigateli ustida. Google Play Billing, Play Games bulutli saqlash, 3 til (uz/ru/en).',
@@ -111,6 +113,7 @@ export const content: SiteContent = {
     },
     {
       id: 'savdo-crm',
+      private: true,
       title: 'Savdo CRM',
       description: {
         uz: 'Ombor + savdo + kassa tizimi; birinchi mijoz — Atoyo (ulgurji va dona, $ va soʻm). 8 rol va ruxsatlar, kirim, sotuv, toʻlov, qaytarish, kassa smenasi, inkassatsiya, Excel import, oflayn rejim (PIN), Telegram xabarlari, uz/ru/en. Ishlab chiqilmoqda.',
@@ -124,6 +127,7 @@ export const content: SiteContent = {
     },
     {
       id: 'lahza',
+      private: true,
       title: 'Lahza',
       description: {
         uz: 'Instagram uslubidagi ijtimoiy ilova: lenta, stories, reels, direct xabarlar va admin panel. Bare React Native CLI, tipli navigatsiya, oflayn saqlanuvchi server holati. Yopiq testda, ishlab chiqilmoqda (Android APK bor, Play Marketda yoʻq).',
@@ -139,6 +143,7 @@ export const content: SiteContent = {
     },
     {
       id: 'gashtak',
+      private: true,
       title: 'Gashtak',
       description: {
         uz: 'Oʻzbek tilidagi messenjer: chat, guruh, kanal va ovozli qoʻngʻiroq. Veb, desktop va Android (beta). Oʻz serverida, real vaqt (Socket.IO) va WebRTC qoʻngʻiroqlar.',
@@ -169,6 +174,7 @@ export const content: SiteContent = {
     },
     {
       id: 'organick',
+      private: true,
       title: 'Organick',
       description: {
         uz: 'Organik oziq-ovqat onlayn-doʻkoni: 3 tilli interfeys, Google / email / SMS kirish, dark/light rejim, admin panel, buyurtmalar Telegramga.',
