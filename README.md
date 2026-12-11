@@ -35,7 +35,7 @@ npm run lint         # oxlint
 ## Making it yours
 
 Everything personal lives in **one file**: [`src/data/content.ts`](src/data/content.ts) —
-name, bio, the six projects, skills, work history and social links. UI strings (labels,
+name, bio, the projects, skills, work history and social links. UI strings (labels,
 buttons, form copy) live in [`src/i18n/uz.ts`](src/i18n/uz.ts) and
 [`src/i18n/en.ts`](src/i18n/en.ts); `uz.ts` defines the shape, so TypeScript will tell you
 if a key is missing from the English dictionary.
@@ -57,7 +57,7 @@ does not render that link. Shipping a link to `example.com` or to a bare `linked
 worse than shipping none, so `npm test` rejects both.
 
 `npm run assets` regenerates the project artwork and the OG source SVG deterministically.
-`public/images/og-image.png` and `public/Abdulmajid_Sharipov_Frontend_CV.pdf` are committed binaries — the PNG is a
+`public/images/og-image.png` and `public/Abdulmajid_Sharipov_Frontend_CV.pdf` (old CV, kept for external links; the site button links `/Abdulmajid_Sharipov_Fullstack_CV.pdf`, added separately) are committed binaries — the PNG is a
 1200×630 render of `og-image.svg` (social platforms do not accept SVG previews), and the PDF
 is a placeholder résumé built from the same content.
 

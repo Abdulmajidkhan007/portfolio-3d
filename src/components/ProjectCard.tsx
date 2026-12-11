@@ -135,6 +135,17 @@ export default function ProjectCard({ project, index }: { project: Project; inde
                 <span aria-hidden>↗</span>
               </a>
             )}
+            {project.gitlab && (
+              <a
+                href={project.gitlab}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
+              >
+                {t.projects.gitlab}
+                <span aria-hidden>↗</span>
+              </a>
+            )}
             {project.details && (
               <a
                 href={project.details}

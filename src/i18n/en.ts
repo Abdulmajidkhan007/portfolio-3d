@@ -59,6 +59,7 @@ export const en: Dictionary = {
     live: 'Live demo',
     app: 'Get the app',
     code: 'Code',
+    gitlab: 'GitLab',
     details: 'Details',
     featured: 'Featured',
     empty: 'No projects in this category.',

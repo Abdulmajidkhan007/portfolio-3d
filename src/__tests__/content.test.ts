@@ -8,7 +8,6 @@ const publicPath = (assetPath: string) =>
 
 /** Every `/…` path in content.ts must resolve to a committed file under public/. */
 const assetPaths = [
-  content.profile.resume,
   content.profile.avatarImage,
   content.hero.videoSrc,
   content.hero.videoPoster,
@@ -18,6 +17,28 @@ const assetPaths = [
 describe('asset paths', () => {
   it.each(assetPaths)('%s exists under public/', (path) => {
     expect(existsSync(publicPath(path))).toBe(true)
+  })
+})
+
+describe('resume', () => {
+  it('points at the Fullstack CV', () => {
+    expect(content.profile.resume).toBe('/Abdulmajid_Sharipov_Fullstack_CV.pdf')
+  })
+
+  // The Fullstack PDF is added separately from this change, so only the old
+  // file (still linked from outside) is asserted to exist here.
+  it('keeps the old Frontend CV, which external links point to', () => {
+    expect(existsSync(publicPath('/Abdulmajid_Sharipov_Frontend_CV.pdf'))).toBe(true)
+  })
+})
+
+describe('private repositories', () => {
+  const privateRepos = /atoyo-e-commerce|savdo-crm|lahza|gashtak|memory-game|bichim|Organick_org/i
+
+  it('never get a code link', () => {
+    for (const project of content.projects) {
+      expect(`${project.repo ?? ''} ${project.gitlab ?? ''}`).not.toMatch(privateRepos)
+    }
   })
 })
 
@@ -75,7 +96,7 @@ describe('outbound links', () => {
   const placeholder = /^https?:\/\/(www\.)?(example\.(com|org)|linkedin\.com\/in\/?|t\.me\/?|twitter\.com\/?|x\.com\/?)$|example\.(com|org)/i
 
   const urls = [
-    ...content.projects.flatMap((project) => [project.live, project.repo]),
+    ...content.projects.flatMap((project) => [project.live, project.repo, project.gitlab]),
     ...content.socials.map((social) => social.href),
   ].filter((value): value is string => typeof value === 'string')
 

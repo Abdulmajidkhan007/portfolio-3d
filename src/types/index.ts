@@ -23,6 +23,8 @@ export interface Project {
   /** Where the mobile build can be installed from — store page or APK. */
   app?: string
   repo?: string
+  /** GitLab mirror of the public repo. */
+  gitlab?: string
   /** Batafsil sahifa — profil reposidagi docs/<repo>.md (to'liq URL). */
   details?: string
   year: number

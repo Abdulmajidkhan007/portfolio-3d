@@ -56,6 +56,7 @@ export const uz = {
     },
     live: 'Jonli koʻrish',
     app: 'Ilovani yuklab olish',
+    gitlab: 'GitLab',
     code: 'Kod',
     details: 'Batafsil',
     featured: 'Tanlangan',

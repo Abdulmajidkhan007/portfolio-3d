@@ -30,12 +30,6 @@ describe('rezyume', () => {
     expect(html).toContain('https://abdulmajid.uz')
   })
 
-  it('botlar soni saytdagi raqam bilan bir xil', () => {
-    const bots = content.about.stats.find((stat) => stat.label.en === 'Telegram bots')
-    expect(bots).toBeDefined()
-    expect(html).toContain(`${bots!.value} bots`)
-  })
-
   it('eskirgan ma\'lumot qaytib kelmagan', () => {
     for (const stale of ['netlify', 'abdullohhacker007', '10 000+', '12 ta bot']) {
       expect(html.toLowerCase()).not.toContain(stale.toLowerCase())

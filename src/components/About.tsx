@@ -117,7 +117,7 @@ export default function About() {
               ))}
             </div>
 
-            <dl className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <dl className="mt-10 grid grid-cols-3 gap-3">
               {content.about.stats.map((stat) => (
                 <div key={stat.label.en} data-about-stat className="glass rounded-2xl px-4 py-4">
                   <dt className="sr-only">{stat.label[lang]}</dt>
