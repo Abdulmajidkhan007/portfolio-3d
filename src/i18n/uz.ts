@@ -56,6 +56,10 @@ export const uz = {
     },
     live: 'Jonli koʻrish',
     app: 'Ilovani yuklab olish',
+    gitlab: 'GitLab',
+    private: 'Private',
+    privateNote:
+      'Koʻp loyihalarim tijorat mahsuloti — kodni nusxalashdan himoya qilish uchun repolar yopiq (private). Kodni ish beruvchiga soʻrov boʻyicha koʻrsataman.',
     code: 'Kod',
     details: 'Batafsil',
     featured: 'Tanlangan',

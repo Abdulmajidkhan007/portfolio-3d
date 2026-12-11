@@ -23,6 +23,10 @@ export interface Project {
   /** Where the mobile build can be installed from — store page or APK. */
   app?: string
   repo?: string
+  /** Closed-source: the card shows a "Private" badge instead of a code link. */
+  private?: boolean
+  /** GitLab mirror of the public repo. */
+  gitlab?: string
   /** Batafsil sahifa — profil reposidagi docs/<repo>.md (to'liq URL). */
   details?: string
   year: number

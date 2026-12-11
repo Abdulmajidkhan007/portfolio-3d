@@ -15,6 +15,7 @@ import type { SiteContent } from '@/types'
  */
 // Har loyihaning to'liq tavsifi profil reposida yuritiladi — kartada qisqasi.
 const DOCS = 'https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs'
+const CASES = 'https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/case-studies'
 
 export const content: SiteContent = {
   profile: {
@@ -26,7 +27,7 @@ export const content: SiteContent = {
     location: { uz: 'Qoʻqon, Oʻzbekiston', en: 'Qoqon, Uzbekistan' },
     email: 'abdulmajidsharipovish@gmail.com',
     phone: '+998 90 854 56 03',
-    resume: '/Abdulmajid_Sharipov_Frontend_CV.pdf',
+    resume: '/Abdulmajid_Sharipov_Fullstack_CV.pdf',
     avatarImage: null,
     // No generated portrait: a photoreal AI face reads as a picture of a real
     // person, which this is not. The 3D neon avatar renders instead (2026-10-09).
@@ -64,14 +65,14 @@ export const content: SiteContent = {
         'I have shipped realtime applications, authentication systems and admin panels end to end. Performance and code quality get particular attention.',
       ],
     },
-    // Faqat tekshirsa bo'ladigan raqamlar (2026-10-26): dasturlash 2024-yil
-    // sentyabrdan (Pro Teach); jonli saytlar — Organick, Lumina, KidsWear,
-    // Suhbat (veb), shu sayt (atoyo.uz 2026-10-26 da to'xtatildi); botlar —
-    // telegram-bots reposi; real do'kon — atoyo.uz (oktabrgacha ishlatilgan).
+    // Faqat tekshirsa bo'ladigan raqamlar (2026-12-11): dasturlash 2024-yil
+    // sentyabrdan (Pro Teach). "Loyiha va ilovalar" — haqiqiy jonli yoki
+    // ishlatilgan sanasi bor 6 ta: ATOYO, Memory Game, Lahza, Gashtak, Organick,
+    // shu sayt. Savdo CRM (ishlab chiqilmoqda), Hamyon (jonli havola yo'q) va
+    // to'xtatilgan botlar sanalmaydi. Real do'kon — Atoyo (oktabrgacha).
     stats: [
       { value: '2', label: { uz: 'yil dasturlashda', en: 'years of coding' } },
-      { value: '5', label: { uz: 'jonli sayt', en: 'live websites' } },
-      { value: '16', label: { uz: 'Telegram bot', en: 'Telegram bots' } },
+      { value: '6', label: { uz: 'loyiha va ilova', en: 'projects and apps' } },
       { value: '1', label: { uz: 'real doʻkonda ishlatilgan', en: 'real store used it' } },
     ],
   },
@@ -79,54 +80,112 @@ export const content: SiteContent = {
   projects: [
     {
       id: 'atoyo',
+      private: true,
       title: 'ATOYO Santexnika',
       description: {
-        uz: 'Qoʻqondagi santexnika doʻkoni uchun: sayt, mobil ilova, bot, admin panel va doʻkon TV ekrani bitta Firestore bazasida. Buyurtmalar Telegram guruhida boshqarilgan. 2026-yil oktabrda toʻxtatilgan: doʻkon xodimlarining butun tizimni boshqarishga vaqti yoʻq.',
-        en: 'Built for a plumbing store in Qoqon: a site, a mobile app, a bot, an admin panel and an in-store TV screen on one Firestore database. Orders were handled in a Telegram group. Paused in October 2026: the store staff have no time to run the whole system.',
+        uz: 'Qoʻqondagi santexnika doʻkoni uchun e-commerce: sayt, Android ilova, desktop, iOS (PWA), Telegram bot, admin panel va doʻkon TV ekrani bitta bazada. AI: Gemini rasm tahlili va katalog kartochkasi, Anthropic tavsifi, uz→en/ru tarjima. Ombor va hisobot, optom kabinet, Excel import. ~500 mahsulot, doʻkonda ishlatilgan; 2026-yil oktabrda toʻxtatilgan.',
+        en: 'E-commerce for a plumbing store in Qoqon: website, Android app, desktop, iOS (PWA), Telegram bot, admin panel and an in-store TV screen on one database. AI: Gemini image analysis and catalog cards, Anthropic descriptions, uz→en/ru translation. Stock and reports, wholesale cabinet, Excel import. ~500 products, used in the store; paused in October 2026.',
       },
       category: 'web',
       kinds: [{ uz: 'Sayt', en: 'Site' }, { uz: 'Ilova', en: 'App' }, { uz: 'Bot', en: 'Bot' }, { uz: 'Admin panel', en: 'Admin panel' }, { uz: 'TV ekran', en: 'TV screen' }],
-      tags: ['Next.js 16', 'React Native', 'Firebase', 'Telegram API'],
-      // The APK link lands here once the CI publishes a Release (see the repo).
+      tags: ['Next.js 16', 'React Native', 'Firebase', 'Gemini', 'Anthropic'],
       image: '/images/projects/project-1.svg',
       imageHd: '/images/projects/project-1.webp',
-      // `app` goes here once the build has a store page or a release to link to.
-      details: `${DOCS}/atoyo-e-commerce.md`,
+      // Private repo: no code link, only the case study.
+      details: `${DOCS}/KEYS-ATOYO.md`,
       year: 2026,
       featured: true,
     },
     {
-      id: 'lumina',
-      title: 'Lumina',
+      id: 'memory-game',
+      private: true,
+      title: 'Memory Game',
       description: {
-        uz: 'Bare React Native CLI asosidagi ijtimoiy tarmoq ilovasi. New Architecture, tipli navigatsiya, offline saqlanuvchi server holati va Reanimated animatsiyalari.',
-        en: 'A social media app on bare React Native CLI: New Architecture, fully typed navigation, offline-persisted server state and Reanimated motion.',
+        uz: 'Xotira oʻyini: veb (PWA) va Android, bitta umumiy oʻyin dvigateli ustida. Google Play Billing, Play Games bulutli saqlash, 3 til (uz/ru/en).',
+        en: 'A memory game for web (PWA) and Android on one shared game engine. Google Play Billing, Play Games cloud save, 3 languages (uz/ru/en).',
       },
       category: 'mobile',
-      kinds: [{ uz: 'Ilova', en: 'App' }],
-      tags: ['React Native', 'React', 'TanStack Query', 'Zustand'],
-      image: '/images/projects/project-3.svg',
-      imageHd: '/images/projects/project-3.webp',
-      live: 'https://lumina-007app.web.app',
-      repo: 'https://github.com/Abdulmajidkhan007/lumina',
-      details: `${DOCS}/lumina.md`,
+      kinds: [{ uz: 'Veb (PWA)', en: 'Web (PWA)' }, { uz: 'Android', en: 'Android' }],
+      tags: ['React 19', 'React Native', 'Fastify', 'PostgreSQL'],
+      image: '/images/projects/shots/memory-game.webp',
+      live: 'https://nafisoft.uz/memory-game/',
       year: 2026,
-      featured: true,
+    },
+    {
+      id: 'savdo-crm',
+      private: true,
+      title: 'Savdo CRM',
+      description: {
+        uz: 'Ombor + savdo + kassa tizimi; birinchi mijoz — Atoyo (ulgurji va dona, $ va soʻm). 8 rol va ruxsatlar, kirim, sotuv, toʻlov, qaytarish, kassa smenasi, inkassatsiya, Excel import, oflayn rejim (PIN), Telegram xabarlari, uz/ru/en. Ishlab chiqilmoqda.',
+        en: 'A warehouse + sales + cash register system; first client is Atoyo (wholesale and retail, USD and UZS). 8 roles and permissions, receiving, sales, payments, returns, cash shifts, cash collection, Excel import, offline mode (PIN), Telegram alerts, uz/ru/en. In development.',
+      },
+      category: 'web',
+      kinds: [{ uz: 'Veb ilova', en: 'Web app' }, { uz: 'Ishlab chiqilmoqda', en: 'In development' }],
+      tags: ['NestJS', 'Prisma', 'PostgreSQL', 'React', 'Vite', 'Redux Toolkit', 'shadcn/ui', 'Zod', 'pnpm'],
+      image: '/images/projects/project-5.svg',
+      year: 2026,
+    },
+    {
+      id: 'lahza',
+      private: true,
+      title: 'Lahza',
+      description: {
+        uz: 'Instagram uslubidagi ijtimoiy ilova: lenta, stories, reels, direct xabarlar va admin panel. Bare React Native CLI, tipli navigatsiya, oflayn saqlanuvchi server holati. Yopiq testda, ishlab chiqilmoqda (Android APK bor, Play Marketda yoʻq).',
+        en: 'An Instagram-style social app: feed, stories, reels, direct messages and an admin panel. Bare React Native CLI, typed navigation, offline-persisted server state. In closed testing and in development (Android APK exists, not on Play Store).',
+      },
+      category: 'mobile',
+      kinds: [{ uz: 'Ilova', en: 'App' }, { uz: 'Veb', en: 'Web' }, { uz: 'Admin panel', en: 'Admin panel' }],
+      tags: ['React Native', 'TanStack Query', 'Zustand', 'Firebase'],
+      image: '/images/projects/shots/lahza.webp',
+      live: 'https://lumina-007app.web.app',
+      details: `${CASES}/lahza.md`,
+      year: 2026,
+    },
+    {
+      id: 'gashtak',
+      private: true,
+      title: 'Gashtak',
+      description: {
+        uz: 'Oʻzbek tilidagi messenjer: chat, guruh, kanal va ovozli qoʻngʻiroq. Veb, desktop va Android (beta). Oʻz serverida, real vaqt (Socket.IO) va WebRTC qoʻngʻiroqlar.',
+        en: 'An Uzbek-language messenger: chats, groups, channels and voice calls. Web, desktop and Android (beta). Self-hosted, real-time (Socket.IO) and WebRTC calls.',
+      },
+      category: 'web',
+      kinds: [{ uz: 'Veb', en: 'Web' }, { uz: 'Desktop', en: 'Desktop' }, { uz: 'Android (beta)', en: 'Android (beta)' }],
+      tags: ['NestJS', 'PostgreSQL', 'Socket.IO', 'WebRTC', 'React 19', 'Electron', 'React Native'],
+      image: '/images/projects/shots/gashtak.webp',
+      live: 'https://web.gashtak-app.uz',
+      details: `${CASES}/gashtak.md`,
+      year: 2026,
+    },
+    {
+      id: 'hamyon',
+      title: 'Hamyon',
+      description: {
+        uz: 'Shaxsiy moliya ilovasi: tezkor matnli kiritish (kecha 27000ga taksi), hamyonlar, byudjetlar, hisobotlar; uz/ru, dark/light.',
+        en: 'A personal finance app: quick text entry (kecha 27000ga taksi), wallets, budgets, reports; uz/ru, dark/light.',
+      },
+      category: 'web',
+      kinds: [{ uz: 'Veb ilova', en: 'Web app' }],
+      tags: ['Vue 3', 'TypeScript', 'NestJS', 'Prisma 7', 'PostgreSQL', 'Docker', 'GitLab CI'],
+      image: '/images/projects/project-3.svg',
+      repo: 'https://github.com/Abdulmajidkhan007/hamyon',
+      gitlab: 'https://gitlab.com/AbdulmajidSharipov/hamyon',
+      year: 2026,
     },
     {
       id: 'organick',
+      private: true,
       title: 'Organick',
       description: {
-        uz: 'Organik oziq-ovqat onlayn-doʻkoni: 3 tilli interfeys, Firebase autentifikatsiyasining 3 usuli (Google, email, SMS OTP), dark/light rejim va himoyalangan admin panel.',
-        en: 'Organic food store: a trilingual interface, three Firebase sign-in methods (Google, email, SMS OTP), dark/light mode and a protected admin dashboard.',
+        uz: 'Organik oziq-ovqat onlayn-doʻkoni: 3 tilli interfeys, Google / email / SMS kirish, dark/light rejim, admin panel, buyurtmalar Telegramga.',
+        en: 'Organic food store: a trilingual interface, Google / email / SMS sign-in, dark/light mode, an admin panel and orders sent to Telegram.',
       },
       category: 'web',
       kinds: [{ uz: 'Veb sayt', en: 'Website' }, { uz: 'Admin panel', en: 'Admin panel' }],
-      tags: ['React 19', 'Redux Toolkit', 'Firebase', 'i18next'],
+      tags: ['React 19', 'Redux Toolkit', 'Firebase', 'Playwright'],
       image: '/images/projects/project-4.svg',
       imageHd: '/images/projects/project-4.webp',
       live: 'https://organick-e1c5a.web.app',
-      repo: 'https://github.com/Abdulmajidkhan007/Organick_org',
       details: `${DOCS}/organick_org.md`,
       year: 2026,
     },
@@ -134,12 +193,12 @@ export const content: SiteContent = {
       id: 'telegram-bots',
       title: 'Telegram Bots',
       description: {
-        uz: '16 ta bot bitta monorepoda, bitta buyruq bilan ishga tushadi (hozir toʻxtatilgan, kod ochiq): spam filtri, video yuklovchi, virus tekshiruvi, xarajat hisobi (ovozli xabar ham), Gemini bilan savol-javob va IT testlari. Har commitdan oldin testlar va kalit skaneri.',
-        en: '16 bots in one monorepo, started with a single command (currently stopped, code is public): spam filter, video downloader, virus check, expense tracker (voice messages too), Gemini Q&A and IT quizzes. Tests and a secret scanner run before every commit.',
+        uz: 'Bitta monorepodagi Telegram botlar toʻplami, bitta buyruq bilan ishga tushadi. Hozir toʻxtatilgan, kod ochiq.',
+        en: 'A collection of Telegram bots in one monorepo, started with a single command. Currently stopped; the code is public.',
       },
       category: 'tool',
       kinds: [{ uz: 'Bot', en: 'Bot' }],
-      tags: ['Node.js', 'Python', 'aiogram 3', 'Gemini API'],
+      tags: ['Node.js', 'Python', 'TypeScript', 'Gemini API'],
       image: '/images/projects/project-2.svg',
       repo: 'https://github.com/Abdulmajidkhan007/telegram-bots',
       details: `${DOCS}/telegram-bots.md`,
@@ -158,6 +217,7 @@ export const content: SiteContent = {
       image: '/images/projects/project-6.svg',
       imageHd: '/images/projects/project-6.webp',
       live: 'https://abdulmajid.uz',
+      repo: 'https://github.com/Abdulmajidkhan007/portfolio-3d',
       details: `${DOCS}/portfolio-3d.md`,
       year: 2026,
     },
@@ -179,6 +239,16 @@ export const content: SiteContent = {
     { name: 'GSAP', group: 'threed', tab: 'skills', short: 'GS', color: '#88ce02' },
     { name: 'Three.js', group: 'threed', tab: 'skills', short: '3JS', color: '#00ff88' },
     { name: 'React Three Fiber', group: 'threed', tab: 'skills', short: 'R3F', color: '#00d4ff' },
+    { name: 'NestJS', group: 'core', tab: 'skills', short: 'Nest', color: '#e0234e' },
+    { name: 'PostgreSQL', group: 'core', tab: 'skills', short: 'PG', color: '#4169e1' },
+    { name: 'Prisma', group: 'core', tab: 'skills', short: 'Pri', color: '#5a67d8' },
+    { name: 'Drizzle', group: 'core', tab: 'skills', short: 'Dz', color: '#c5f74f' },
+    { name: 'Hono', group: 'core', tab: 'skills', short: 'Hono', color: '#ff6a2b' },
+    { name: 'Vue', group: 'core', tab: 'skills', short: 'Vue', color: '#42b883' },
+    { name: 'Socket.IO', group: 'core', tab: 'skills', short: 'WS', color: '#e8ecf4' },
+    { name: 'Jest', group: 'core', tab: 'skills', short: 'Jest', color: '#c21325' },
+    { name: 'Vitest', group: 'core', tab: 'skills', short: 'Vit', color: '#6e9f18' },
+    { name: 'Playwright', group: 'core', tab: 'skills', short: 'PW', color: '#2ead33' },
 
     // Everything I reach for around the code — the "Tools" pill.
     { name: 'Firebase', group: 'tooling', tab: 'tools', short: 'FB', color: '#ffca28' },
@@ -194,30 +264,47 @@ export const content: SiteContent = {
     { name: 'Cloud Functions', group: 'tooling', tab: 'tools', short: 'CF', color: '#ffa000' },
     { name: 'VS Code', group: 'tooling', tab: 'tools', short: 'VSC', color: '#007acc' },
     { name: 'Figma', group: 'tooling', tab: 'tools', short: 'Fig', color: '#f24e1e' },
+    { name: 'Docker', group: 'tooling', tab: 'tools', short: 'Dk', color: '#2496ed' },
+    { name: 'GitLab CI', group: 'tooling', tab: 'tools', short: 'GL', color: '#fc6d26' },
+    { name: 'GitHub Actions', group: 'tooling', tab: 'tools', short: 'GA', color: '#2088ff' },
+    { name: 'Cloudflare', group: 'tooling', tab: 'tools', short: 'CF', color: '#f38020' },
+    { name: 'pm2', group: 'tooling', tab: 'tools', short: 'pm2', color: '#2b037a' },
+    { name: 'Claude Code', group: 'tooling', tab: 'tools', short: 'CC', color: '#d97757' },
   ],
 
   experience: [
     {
-      id: 'exp-frontend',
-      role: { uz: 'Frontend Developer', en: 'Frontend Developer' },
-      company: 'Freelance',
-      period: { uz: 'Sentyabr 2025 — hozir', en: 'September 2025 — present' },
+      id: 'exp-alia',
+      role: { uz: 'Frontend team lead', en: 'Frontend team lead' },
+      company: 'A.L.I.A. Learning Center',
+      period: { uz: 'Avgust 2026 — hozir', en: 'August 2026 — present' },
       description: {
-        uz: 'Mijoz talablariga mos piksel-aniq interfeyslarni React va TypeScript bilan ishlab chiqaman. Firebase (Auth, Firestore, Storage) integratsiyasi orqali real vaqtda ishlovchi funksiyalarni joriy etdim, Framer Motion bilan foydalanuvchi tajribasini yaxshilovchi animatsiyalar qoʻshdim.',
-        en: 'I build pixel-accurate interfaces to client requirements with React and TypeScript. Shipped realtime features through Firebase (Auth, Firestore, Storage) and added motion with Framer Motion to sharpen the user experience.',
+        uz: 'Oʻquv markazlari uchun CRM (alia.uz). Butun frontendni JSX dan qatʼiy TypeScriptga oʻtkazdim (repodagi 440+ commitdan 128 tasi meniki). Jamoa uchun kod qoidalari va hujjatlar yozdim, shunda har bir frontend dasturchi bir xil tuzilmada ishlaydi. Ikki bosqichli kirish, developer va super-admin panellari, telefon dublikatini tekshirish va oʻqituvchi KPI ekranlarini yaratdim.',
+        en: 'A CRM for training centers (alia.uz). Migrated the whole frontend from JSX to strict TypeScript (128 of the repo\'s 440+ commits are mine). Wrote the team\'s coding rules and docs so every frontend developer follows the same structure. Built two-step login, developer and super-admin panels, duplicate-phone checks and teacher KPI screens.',
       },
-      stack: ['React', 'TypeScript', 'Firebase', 'Framer Motion'],
+      stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind', 'TanStack Query'],
     },
     {
-      id: 'exp-monorepo',
-      role: { uz: 'Mustaqil loyihalar', en: 'Personal projects' },
-      company: 'GitHub',
-      period: { uz: '2025 — hozir', en: '2025 — present' },
+      id: 'exp-freelance',
+      role: { uz: 'Freelance dasturchi — veb, mobil, Telegram botlar', en: 'Freelance developer — web, mobile, Telegram bots' },
+      company: 'Freelance',
+      period: { uz: 'Oktabr 2025 — hozir', en: 'October 2025 — present' },
       description: {
-        uz: 'Monorepo arxitekturasini amalda oʻrgandim: KidsWear va ATOYO loyihalarida veb va mobil ilova bitta kod bazasidan chiqadi. Zod bilan yagona domen modeli, TanStack Query bilan server holati, Turborepo bilan build orkestratsiyasi.',
-        en: 'Learned monorepo architecture in practice: on KidsWear and ATOYO the web and mobile apps ship from one codebase. A single Zod-defined domain model, server state via TanStack Query, build orchestration with Turborepo.',
+        uz: 'Santexnika doʻkoni uchun e-commerce platformasi: sayt, Android ilova, desktop va doʻkon TV ekrani bitta bazada (~500 mahsulot, 2026-yil oktabrgacha doʻkonda ishlatilgan). AI yordamida mahsulot kiritish: admin rasm yuklaydi, Gemini Vision tayyor katalog kartochkasini qaytaradi.',
+        en: 'An e-commerce platform for a plumbing store: website, Android app, desktop and in-store TV screen on one database (~500 products, used in the store until October 2026). AI-assisted product entry: the admin uploads a photo and Gemini Vision returns a ready catalog card.',
       },
-      stack: ['React Native', 'Zod', 'Turborepo', 'TanStack Query'],
+      stack: ['Next.js', 'React Native', 'Firebase', 'Gemini', 'Telegram'],
+    },
+    {
+      id: 'exp-fullstack',
+      role: { uz: 'Fullstack mustaqil loyihalar', en: 'Independent fullstack projects' },
+      company: 'GitHub',
+      period: { uz: '2026', en: '2026' },
+      description: {
+        uz: 'NestJS + PostgreSQL backendli loyihalar (Gashtak, Savdo CRM, Hamyon) va Google Playga chiqqan ilova (Memory Game).',
+        en: 'Projects with NestJS + PostgreSQL backends (Gashtak, Savdo CRM, Hamyon) and an app released on Google Play (Memory Game).',
+      },
+      stack: ['NestJS', 'PostgreSQL', 'Prisma', 'React Native'],
     },
     {
       id: 'exp-proteach',

@@ -59,9 +59,11 @@ export default function Projects() {
           </ul>
         </div>
 
+        <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted">{t.projects.privateNote}</p>
+
         <motion.div
           layout
-          className="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3"
+          className="mt-8 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3"
         >
           <AnimatePresence mode="popLayout">
             {visible.map((project, index) => (
