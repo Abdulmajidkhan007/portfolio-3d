@@ -277,7 +277,7 @@ export const content: SiteContent = {
       id: 'exp-alia',
       role: { uz: 'Frontend team lead', en: 'Frontend team lead' },
       company: 'A.L.I.A. Learning Center',
-      period: { uz: 'Avgust 2026 — hozir', en: 'August 2026 — present' },
+      period: { uz: 'Iyun 2026 — hozir', en: 'June 2026 — present' },
       description: {
         uz: 'Oʻquv markazlari uchun CRM (alia.uz). Butun frontendni JSX dan qatʼiy TypeScriptga oʻtkazdim (repodagi 440+ commitdan 128 tasi meniki). Jamoa uchun kod qoidalari va hujjatlar yozdim, shunda har bir frontend dasturchi bir xil tuzilmada ishlaydi. Ikki bosqichli kirish, developer va super-admin panellari, telefon dublikatini tekshirish va oʻqituvchi KPI ekranlarini yaratdim.',
         en: 'A CRM for training centers (alia.uz). Migrated the whole frontend from JSX to strict TypeScript (128 of the repo\'s 440+ commits are mine). Wrote the team\'s coding rules and docs so every frontend developer follows the same structure. Built two-step login, developer and super-admin panels, duplicate-phone checks and teacher KPI screens.',
@@ -288,7 +288,7 @@ export const content: SiteContent = {
       id: 'exp-freelance',
       role: { uz: 'Freelance dasturchi — veb, mobil, Telegram botlar', en: 'Freelance developer — web, mobile, Telegram bots' },
       company: 'Freelance',
-      period: { uz: 'Oktabr 2025 — hozir', en: 'October 2025 — present' },
+      period: { uz: 'May 2025 — hozir', en: 'May 2025 — present' },
       description: {
         uz: 'Santexnika doʻkoni uchun e-commerce platformasi: sayt, Android ilova, desktop va doʻkon TV ekrani bitta bazada (~500 mahsulot, 2026-yil oktabrgacha doʻkonda ishlatilgan). AI yordamida mahsulot kiritish: admin rasm yuklaydi, Gemini Vision tayyor katalog kartochkasini qaytaradi.',
         en: 'An e-commerce platform for a plumbing store: website, Android app, desktop and in-store TV screen on one database (~500 products, used in the store until October 2026). AI-assisted product entry: the admin uploads a photo and Gemini Vision returns a ready catalog card.',
