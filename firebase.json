@@ -3,7 +3,7 @@
     "public": "dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "redirects": [
-      { "source": "/resume.pdf", "destination": "/Abdulmajid_Sharipov_Frontend_CV.pdf", "type": 301 }
+      { "source": "/resume.pdf", "destination": "/Abdulmajid_Sharipov_Fullstack_CV.pdf", "type": 301 }
     ],
     "rewrites": [
       {

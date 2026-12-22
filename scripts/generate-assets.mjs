@@ -250,21 +250,23 @@ function card(index) {
 
 function ogImage() {
   const id = 'og'
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Abdulmajid Sharipov — Frontend Developer &amp; 3D Enthusiast">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Abdulmajid Sharipov — Full-stack Developer">
   ${defs(id, NEON, CYAN, 20)}
   <rect width="1200" height="630" fill="${BG}"/>
   <rect width="1200" height="630" fill="url(#grid-${id})"/>
-  <ellipse cx="880" cy="300" rx="360" ry="300" fill="url(#glow-${id})" filter="url(#blur-${id})"/>
-  ${wireSphere(7, 900, 315, 190, NEON)}
+  <ellipse cx="960" cy="300" rx="340" ry="300" fill="url(#glow-${id})" filter="url(#blur-${id})"/>
+  ${wireSphere(7, 990, 300, 170, NEON)}
   <text x="90" y="250" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" fill="${NEON}"
-        letter-spacing="6">FRONTEND DEVELOPER</text>
+        letter-spacing="6">FULL-STACK DEVELOPER</text>
   <text x="86" y="345" font-family="ui-sans-serif, system-ui, sans-serif" font-size="66" font-weight="700"
         fill="#e8ecf4">Abdulmajid</text>
   <text x="86" y="420" font-family="ui-sans-serif, system-ui, sans-serif" font-size="66" font-weight="700"
         fill="url(#g-${id})">Sharipov</text>
-  <text x="90" y="486" font-family="ui-monospace, monospace" font-size="24" fill="#8b93a7">
-    React · TypeScript · Three.js · WebGL</text>
-  <rect x="86" y="530" width="220" height="4" rx="2" fill="url(#g-${id})"/>
+  <text x="90" y="486" font-family="ui-monospace, monospace" font-size="20" fill="#8b93a7">
+    React · TypeScript · React Native · NestJS · PostgreSQL</text>
+  <text x="90" y="580" font-family="ui-monospace, monospace" font-size="22" fill="${NEON}">
+    Google Playda ilova · 5 ta jonli loyiha</text>
+  <rect x="86" y="516" width="220" height="4" rx="2" fill="url(#g-${id})"/>
 </svg>
 `
 }

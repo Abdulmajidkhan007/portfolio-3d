@@ -1,8 +1,8 @@
 export const uz = {
   meta: {
-    title: 'Abdulmajid Sharipov | Frontend Developer &amp; 3D Enthusiast',
+    title: 'Abdulmajid Sharipov | Full-stack Developer',
     description:
-      'Zamonaviy veb-ilovalar va 3D tajribalar yaratuvchi frontend dasturchi. React, TypeScript, Three.js va WebGL.',
+      'Full-stack dasturchi: React 19, TypeScript, Next.js, React Native, NestJS va PostgreSQL. Google Playda ilova, 5 ta jonli loyiha.',
   },
 
   nav: {

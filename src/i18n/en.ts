@@ -2,9 +2,9 @@ import type { Dictionary } from './uz'
 
 export const en: Dictionary = {
   meta: {
-    title: 'Abdulmajid Sharipov | Frontend Developer &amp; 3D Enthusiast',
+    title: 'Abdulmajid Sharipov | Full-stack Developer',
     description:
-      'Frontend developer building modern web applications and 3D experiences with React, TypeScript, Three.js and WebGL.',
+      'Full-stack developer: React 19, TypeScript, Next.js, React Native, NestJS and PostgreSQL. An app on Google Play, 5 live projects.',
   },
 
   nav: {
