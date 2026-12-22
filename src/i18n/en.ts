@@ -68,7 +68,18 @@ export const en: Dictionary = {
     scroll: 'Scroll down',
     cta: 'View my work',
     ctaSecondary: 'Get in touch',
-    available: 'Available for new projects',
+    available: 'Open to offers',
+  },
+
+  principles: {
+    eyebrow: 'Principles',
+    title: 'How I work',
+    items: [
+      { title: 'Strict TypeScript', body: 'No any: one set of types from the frontend to the backend.' },
+      { title: 'Checked, then done', body: 'Code that has not passed typecheck, lint and tests is not ready.' },
+      { title: 'Phone first', body: 'Every page has to work well on a 375px screen.' },
+      { title: 'Code for the team', body: 'Rules and docs, so the next developer gets up to speed fast.' },
+    ],
   },
 
   about: {

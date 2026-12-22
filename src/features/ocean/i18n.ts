@@ -71,4 +71,36 @@ const en: OceanStrings = {
   posterAlt: 'A rowing boat off a small island — still of the ocean scene',
 }
 
-export const oceanStrings: Record<Lang, OceanStrings> = { uz, en }
+const ru: OceanStrings = {
+  title: 'Океан',
+  pageTitle: '3D Lab · Океан | Abdulmajid Sharipov',
+  back: 'Вернуться в портфолио',
+  loading: 'Океан загружается…',
+  cameraFollow: 'Камера за лодкой',
+  cameraFree: 'Свободная камера',
+  cameraToggle: 'Сменить режим камеры (C)',
+  helpTitle: 'Управление',
+  helpShow: 'Управление',
+  helpHide: 'Скрыть управление',
+  keysMove: 'W / ↑ — вперёд, S / ↓ — назад',
+  keysSteer: 'A / ← и D / → — поворот',
+  keysCamera: 'C — режим камеры',
+  keysOrbit: 'Свободная камера: вращайте мышью, колесо — расстояние',
+  touchMove: 'Джойстик: вверх — вперёд, влево/вправо — поворот',
+  touchOrbit: 'Свободная камера: вращайте пальцем, два пальца — расстояние',
+  joystick: 'Джойстик управления лодкой',
+  reducedMotion: 'Меньше движения: спокойное море',
+  liteMode: 'Облегчённая графика',
+  underwater: 'Под водой',
+  qualityLabel: 'Графика',
+  qualityAuto: 'Авто',
+  qualityHigh: 'Высокая',
+  qualityMedium: 'Средняя',
+  qualityLow: 'Низкая',
+  noWebglTitle: 'Ваш браузер не может показать 3D-сцену',
+  errorTitle: '3D-сцена не запустилась',
+  noWebglBody: 'Это снимок сцены. Откройте в браузере с поддержкой WebGL.',
+  posterAlt: 'Лодка у небольшого острова — снимок сцены океана',
+}
+
+export const oceanStrings: Record<Lang, OceanStrings> = { uz, en, ru }

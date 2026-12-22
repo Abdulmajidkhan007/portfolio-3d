@@ -13,7 +13,7 @@ export interface SeoData {
   alternates: { hrefLang: string; href: string }[]
 }
 
-const LOCALE: Record<Lang, string> = { uz: 'uz_UZ', en: 'en_US' }
+const LOCALE: Record<Lang, string> = { uz: 'uz_UZ', en: 'en_US', ru: 'ru_RU' }
 
 export const OG_IMAGE = `${SITE_URL}/images/og-image.png`
 

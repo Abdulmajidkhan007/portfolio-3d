@@ -67,7 +67,18 @@ export const uz = {
     scroll: 'Pastga suring',
     cta: 'Mening ishlarimni koʻrish',
     ctaSecondary: 'Bogʻlanish',
-    available: 'Yangi loyihalar uchun ochiqman',
+    available: 'Ish takliflariga ochiqman',
+  },
+
+  principles: {
+    eyebrow: 'Tamoyillar',
+    title: 'Qanday ishlayman',
+    items: [
+      { title: 'Qatʼiy TypeScript', body: 'any yoʻq: tiplar frontenddan backendgacha bitta.' },
+      { title: 'Tekshirilgan natija', body: 'Typecheck, lint va testdan oʻtmagan kodni tayyor demayman.' },
+      { title: 'Avval telefon', body: 'Har bir sahifa 375px ekranda ham qulay boʻlishi kerak.' },
+      { title: 'Jamoa uchun kod', body: 'Qoidalar va hujjat bor, keyingi dasturchi tez tushunadi.' },
+    ],
   },
 
   about: {

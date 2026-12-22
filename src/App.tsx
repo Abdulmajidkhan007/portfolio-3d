@@ -8,6 +8,7 @@ import ScrollProgress from '@/components/ScrollProgress'
 import CustomCursor from '@/components/CustomCursor'
 import LoadingScreen, { introAlreadySeen } from '@/components/LoadingScreen'
 import Hero from '@/components/Hero'
+import Principles from '@/components/Principles'
 import About from '@/components/About'
 import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
@@ -23,8 +24,17 @@ import type { Lang } from '@/types'
 // The 3D Lab is a separate page with its own chunk; the portfolio never loads it.
 const OceanPage = lazy(() => import('@/features/ocean/OceanPage'))
 
+function HomePage() {
+  return (
+    <>
+      <Hero />
+      <Principles />
+    </>
+  )
+}
+
 const SECTIONS: Record<SectionPage, ComponentType> = {
-  home: Hero,
+  home: HomePage,
   about: About,
   projects: Projects,
   skills: Skills,

@@ -4,8 +4,9 @@ import type { Lang, Localized } from '@/types'
 import { uz } from './uz'
 import type { Dictionary } from './uz'
 import { en } from './en'
+import { ru } from './ru'
 
-export const dictionaries: Record<Lang, Dictionary> = { uz, en }
+export const dictionaries: Record<Lang, Dictionary> = { uz, en, ru }
 
 interface LanguageValue {
   lang: Lang

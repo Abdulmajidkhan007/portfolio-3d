@@ -2,10 +2,10 @@ import type { Lang } from '@/types'
 
 /**
  * Every page has its own URL. Uzbek lives at the root, other languages under a
- * prefix (/en/...). Paths are plain data so the prerender script, the tests
+ * prefix (/en/..., /ru/...). Paths are plain data so the prerender script, the tests
  * and the navbar all agree without importing any page code.
  */
-export const LANGS = ['uz', 'en'] as const satisfies readonly Lang[]
+export const LANGS = ['uz', 'en', 'ru'] as const satisfies readonly Lang[]
 
 export const PAGES = ['home', 'about', 'projects', 'skills', 'experience', 'contact', 'lab'] as const
 export type Page = (typeof PAGES)[number]
@@ -16,7 +16,7 @@ export type SectionPage = (typeof SECTION_PAGES)[number]
 
 export const SITE_URL = 'https://abdulmajid.uz'
 
-const PREFIX: Record<Lang, string> = { uz: '', en: '/en' }
+const PREFIX: Record<Lang, string> = { uz: '', en: '/en', ru: '/ru' }
 
 const SLUGS: Record<Lang, Record<Page, string>> = {
   uz: {
@@ -29,6 +29,15 @@ const SLUGS: Record<Lang, Record<Page, string>> = {
     lab: '3d-lab',
   },
   en: {
+    home: '',
+    about: 'about',
+    projects: 'projects',
+    skills: 'skills',
+    experience: 'experience',
+    contact: 'contact',
+    lab: '3d-lab',
+  },
+  ru: {
     home: '',
     about: 'about',
     projects: 'projects',
@@ -68,7 +77,7 @@ export function matchRoute(pathname: string): RouteEntry | null {
 /** Language a path belongs to, also for unknown paths under a prefix. */
 export function langFromPath(pathname: string): Lang {
   const path = normalize(pathname)
-  return path === '/en' || path.startsWith('/en/') ? 'en' : 'uz'
+  return LANGS.find((lang) => PREFIX[lang] && (path === PREFIX[lang] || path.startsWith(`${PREFIX[lang]}/`))) ?? 'uz'
 }
 
 /**

@@ -4,6 +4,7 @@
     <loc>https://abdulmajid.uz/</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/" />
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -12,6 +13,7 @@
     <loc>https://abdulmajid.uz/haqimda</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/haqimda" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/haqimda" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -20,6 +22,7 @@
     <loc>https://abdulmajid.uz/loyihalar</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/loyihalar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/projects" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/projects" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/loyihalar" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -28,6 +31,7 @@
     <loc>https://abdulmajid.uz/konikmalar</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/konikmalar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/skills" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/skills" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/konikmalar" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -36,6 +40,7 @@
     <loc>https://abdulmajid.uz/tajriba</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/tajriba" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/experience" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/experience" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/tajriba" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -44,6 +49,7 @@
     <loc>https://abdulmajid.uz/boglanish</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/boglanish" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/boglanish" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -52,6 +58,7 @@
     <loc>https://abdulmajid.uz/3d-lab</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/3d-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/3d-lab" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/3d-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/3d-lab" />
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -60,6 +67,7 @@
     <loc>https://abdulmajid.uz/en</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -68,6 +76,7 @@
     <loc>https://abdulmajid.uz/en/about</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/haqimda" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/haqimda" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -76,6 +85,7 @@
     <loc>https://abdulmajid.uz/en/projects</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/loyihalar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/projects" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/projects" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/loyihalar" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -84,6 +94,7 @@
     <loc>https://abdulmajid.uz/en/skills</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/konikmalar" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/skills" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/skills" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/konikmalar" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -92,6 +103,7 @@
     <loc>https://abdulmajid.uz/en/experience</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/tajriba" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/experience" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/experience" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/tajriba" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -100,6 +112,7 @@
     <loc>https://abdulmajid.uz/en/contact</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/boglanish" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/boglanish" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -108,6 +121,70 @@
     <loc>https://abdulmajid.uz/en/3d-lab</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/3d-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/3d-lab" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/3d-lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/3d-lab" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/about</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/haqimda" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/about" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/haqimda" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/projects</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/loyihalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/projects" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/loyihalar" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/skills</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/konikmalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/skills" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/skills" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/konikmalar" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/experience</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/tajriba" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/experience" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/experience" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/tajriba" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/contact</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/boglanish" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/boglanish" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/3d-lab</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/3d-lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/3d-lab" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/3d-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/3d-lab" />
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

@@ -3,7 +3,7 @@ import { useLanguage } from '@/i18n/LanguageContext'
 import { cn } from '@/utils/cn'
 import { LANGS, matchRoute, pathFor } from '@/routes'
 
-/** Segmented UZ / EN switch with a sliding neon indicator. Each option links to the same page in that language. */
+/** Segmented UZ / EN / RU switch with a sliding neon indicator. Each option links to the same page in that language. */
 export default function LanguageToggle({ className }: { className?: string }) {
   const { lang, t } = useLanguage()
   const page = matchRoute(useLocation().pathname)?.page ?? 'home'
@@ -19,8 +19,8 @@ export default function LanguageToggle({ className }: { className?: string }) {
     >
       <span
         aria-hidden
-        className="absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] rounded-full bg-gradient-to-r from-neon/25 to-cyan/25 ring-1 ring-neon/40 transition-transform duration-300 ease-out"
-        style={{ transform: `translateX(${lang === 'en' ? '100%' : '0%'})` }}
+        className="absolute top-0.5 bottom-0.5 left-0.5 w-[calc((100%-4px)/3)] rounded-full bg-gradient-to-r from-neon/25 to-cyan/25 ring-1 ring-neon/40 transition-transform duration-300 ease-out"
+        style={{ transform: `translateX(${LANGS.indexOf(lang) * 100}%)` }}
       />
       {LANGS.map((option) => (
         <Link
