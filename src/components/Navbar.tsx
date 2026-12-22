@@ -1,25 +1,16 @@
 import { useEffect, useState } from 'react'
+import { Link, useLocation } from 'react-router'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useLanguage } from '@/i18n/LanguageContext'
-import { useActiveSection } from '@/hooks/useScrollProgress'
-import { scrollToSection, setScrollLocked } from '@/hooks/useLenis'
+import { setScrollLocked } from '@/hooks/useLenis'
 import { cn } from '@/utils/cn'
-import { OCEAN_PATH } from '@/routes'
+import { SECTION_PAGES, matchRoute, pathFor } from '@/routes'
 import LanguageToggle from './LanguageToggle'
 import ThemeToggle from './ThemeToggle'
 
-export const SECTION_IDS = [
-  'home',
-  'about',
-  'projects',
-  'skills',
-  'experience',
-  'contact',
-] as const
-
 export default function Navbar() {
-  const { t } = useLanguage()
-  const active = useActiveSection(SECTION_IDS)
+  const { t, lang } = useLanguage()
+  const active = matchRoute(useLocation().pathname)?.page ?? null
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -45,17 +36,14 @@ export default function Navbar() {
     return () => window.removeEventListener('keydown', onKey)
   }, [menuOpen])
 
-  const go = (id: string) => {
-    // Unlock before scrolling rather than leaving it to the menuOpen effect.
-    // That effect only runs after this handler returns, so Lenis would still be
-    // stopped when scrollToSection fires and would swallow the scroll outright —
-    // the menu closed and nothing moved.
+  // Unlock right away rather than leaving it to the menuOpen effect, so Lenis
+  // is running again when the new page jumps to the top.
+  const closeMenu = () => {
     setScrollLocked(false)
     setMenuOpen(false)
-    scrollToSection(id)
   }
 
-  const links = SECTION_IDS.map((id) => ({ id, label: t.nav[id === 'home' ? 'home' : id] }))
+  const links = SECTION_PAGES.map((id) => ({ id, to: pathFor(id, lang), label: t.nav[id] }))
 
   return (
     <>
@@ -66,24 +54,23 @@ export default function Navbar() {
         )}
       >
         <nav className="section-shell flex items-center justify-between gap-4">
-          <button
-            type="button"
-            onClick={() => go('home')}
+          <Link
+            to={pathFor('home', lang)}
+            onClick={closeMenu}
             className="font-display text-lg font-bold tracking-tight"
           >
             <span className="neon-text">A</span>
             <span className="text-ink">.Sharipov</span>
-          </button>
+          </Link>
 
           <ul className="hidden items-center gap-1 lg:flex">
             {links.map((link) => (
               <li key={link.id}>
-                <button
-                  type="button"
-                  onClick={() => go(link.id)}
-                  aria-current={active === link.id ? 'true' : undefined}
+                <Link
+                  to={link.to}
+                  aria-current={active === link.id ? 'page' : undefined}
                   className={cn(
-                    'relative rounded-full px-4 py-2 text-sm transition-colors',
+                    'relative block rounded-full px-4 py-2 text-sm transition-colors',
                     active === link.id ? 'text-neon' : 'text-muted hover:text-ink',
                   )}
                 >
@@ -95,27 +82,26 @@ export default function Navbar() {
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}
-                </button>
+                </Link>
               </li>
             ))}
           </ul>
 
           <div className="flex items-center gap-2 sm:gap-3">
-            <a
-              href={OCEAN_PATH}
+            <Link
+              to={pathFor('lab', lang)}
               className="hidden rounded-full border border-line px-4 py-2 text-sm text-muted transition-colors hover:border-cyan/50 hover:text-cyan md:block"
             >
               {t.nav.lab}
-            </a>
+            </Link>
             <LanguageToggle />
             <ThemeToggle />
-            <button
-              type="button"
-              onClick={() => go('contact')}
+            <Link
+              to={pathFor('contact', lang)}
               className="hidden rounded-full border border-neon/40 bg-neon/10 px-5 py-2 text-sm font-medium text-neon transition-all hover:bg-neon/20 hover:shadow-neon sm:block"
             >
               {t.nav.contact}
-            </button>
+            </Link>
             <button
               type="button"
               onClick={() => setMenuOpen((open) => !open)}
@@ -166,16 +152,17 @@ export default function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.06 * index, duration: 0.4 }}
                 >
-                  <button
-                    type="button"
-                    onClick={() => go(link.id)}
+                  <Link
+                    to={link.to}
+                    onClick={closeMenu}
+                    aria-current={active === link.id ? 'page' : undefined}
                     className={cn(
-                      'px-6 py-3 font-display text-3xl font-bold transition-colors',
+                      'block px-6 py-3 font-display text-3xl font-bold transition-colors',
                       active === link.id ? 'neon-text' : 'text-ink/80',
                     )}
                   >
                     {link.label}
-                  </button>
+                  </Link>
                 </motion.li>
               ))}
               <motion.li
@@ -183,12 +170,13 @@ export default function Navbar() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.06 * links.length, duration: 0.4 }}
               >
-                <a
-                  href={OCEAN_PATH}
+                <Link
+                  to={pathFor('lab', lang)}
+                  onClick={closeMenu}
                   className="block px-6 py-3 font-display text-3xl font-bold text-cyan"
                 >
                   {t.nav.lab}
-                </a>
+                </Link>
               </motion.li>
             </ul>
           </motion.div>

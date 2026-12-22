@@ -1,10 +1,45 @@
 import type { Dictionary } from './uz'
 
 export const en: Dictionary = {
-  meta: {
-    title: 'Abdulmajid Sharipov | Frontend Developer &amp; 3D Enthusiast',
-    description:
-      'Frontend developer building modern web applications and 3D experiences with React, TypeScript, Three.js and WebGL.',
+  pages: {
+    home: {
+      title: 'Abdulmajid Sharipov | Full-stack Developer',
+      description:
+        'Full-stack developer: React 19, TypeScript, Next.js, React Native, NestJS and PostgreSQL. An app on Google Play, 5 live projects.',
+    },
+    about: {
+      title: 'About | Abdulmajid Sharipov',
+      description:
+        'Full-stack developer from Qoqon: web, React Native mobile apps and NestJS + PostgreSQL backends. 2 years of coding, 6 projects and apps.',
+    },
+    projects: {
+      title: 'Projects | Abdulmajid Sharipov',
+      description:
+        'The Gashtak messenger, Memory Game on Google Play, Lahza, Organick, Hamyon and more: status, stack and live links.',
+    },
+    skills: {
+      title: 'Skills | Abdulmajid Sharipov',
+      description:
+        'React 19, TypeScript, Next.js 16, React Native (bare CLI), Node.js/NestJS, PostgreSQL/Prisma 7 and Three.js.',
+    },
+    experience: {
+      title: 'Experience | Abdulmajid Sharipov',
+      description:
+        'Frontend team lead on the A.L.I.A. training-center CRM, freelance e-commerce and independent full-stack projects.',
+    },
+    contact: {
+      title: 'Contact | Abdulmajid Sharipov',
+      description: 'Write about a project or a job offer: Telegram, email or phone. I reply within 24 hours.',
+    },
+    lab: {
+      title: '3D Lab · Ocean | Abdulmajid Sharipov',
+      description: 'An interactive ocean scene built with Three.js: steer the boat and dive under the water.',
+    },
+    notFound: {
+      title: 'Page not found | Abdulmajid Sharipov',
+      description: 'This page does not exist.',
+      back: 'Back to the home page',
+    },
   },
 
   nav: {
@@ -33,7 +68,18 @@ export const en: Dictionary = {
     scroll: 'Scroll down',
     cta: 'View my work',
     ctaSecondary: 'Get in touch',
-    available: 'Available for new projects',
+    available: 'Open to offers',
+  },
+
+  principles: {
+    eyebrow: 'Principles',
+    title: 'How I work',
+    items: [
+      { title: 'Strict TypeScript', body: 'No any: one set of types from the frontend to the backend.' },
+      { title: 'Checked, then done', body: 'Code that has not passed typecheck, lint and tests is not ready.' },
+      { title: 'Phone first', body: 'Every page has to work well on a 375px screen.' },
+      { title: 'Code for the team', body: 'Rules and docs, so the next developer gets up to speed fast.' },
+    ],
   },
 
   about: {

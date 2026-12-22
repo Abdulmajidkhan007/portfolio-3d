@@ -1,35 +1,65 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
-import { LanguageProvider } from '@/i18n/LanguageContext'
-import { useLenis } from '@/hooks/useLenis'
+import type { ComponentType } from 'react'
+import { Link, Navigate, Outlet, Route, Routes, useLocation, useNavigate, useNavigationType } from 'react-router'
+import { LanguageProvider, useLanguage } from '@/i18n/LanguageContext'
+import { jumpToTop, useLenis } from '@/hooks/useLenis'
 import Navbar from '@/components/Navbar'
 import ScrollProgress from '@/components/ScrollProgress'
 import CustomCursor from '@/components/CustomCursor'
 import LoadingScreen, { introAlreadySeen } from '@/components/LoadingScreen'
 import Hero from '@/components/Hero'
+import Principles from '@/components/Principles'
 import About from '@/components/About'
 import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
 import Experience from '@/components/Experience'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
-import { isOceanPath, sectionFromLocation } from '@/routes'
-import { scrollToSection } from '@/hooks/useLenis'
+import Seo from '@/components/Seo'
+import { LANGS, LEGACY_PATHS, SECTION_PAGES, langFromPath, pageFromLegacyHash, pathFor } from '@/routes'
+import type { SectionPage } from '@/routes'
+import { seoFor } from '@/seo'
+import type { Lang } from '@/types'
 
 // The 3D Lab is a separate page with its own chunk; the portfolio never loads it.
 const OceanPage = lazy(() => import('@/features/ocean/OceanPage'))
 
-function Site() {
+function HomePage() {
+  return (
+    <>
+      <Hero />
+      <Principles />
+    </>
+  )
+}
+
+const SECTIONS: Record<SectionPage, ComponentType> = {
+  home: HomePage,
+  about: About,
+  projects: Projects,
+  skills: Skills,
+  experience: Experience,
+  contact: Contact,
+}
+
+function PortfolioLayout() {
+  const { lang } = useLanguage()
   const [intro, setIntro] = useState(() => !introAlreadySeen())
+  const { pathname, hash } = useLocation()
+  const navigationType = useNavigationType()
+  const navigate = useNavigate()
   useLenis()
 
-  // Deep links like abdulmajid.uz/contact: once the intro is gone, scroll to that section.
+  // A new page starts at the top; Back/Forward keep the browser's position.
   useEffect(() => {
-    if (intro) return
-    const section = sectionFromLocation(window.location.pathname, window.location.hash)
-    if (!section) return
-    const id = window.setTimeout(() => scrollToSection(section), 150)
-    return () => window.clearTimeout(id)
-  }, [intro])
+    if (navigationType !== 'POP') jumpToTop()
+  }, [pathname, navigationType])
+
+  // Links from the one-page site (abdulmajid.uz/#contact) open the page itself.
+  useEffect(() => {
+    const page = pageFromLegacyHash(hash)
+    if (page) void navigate(pathFor(page, lang), { replace: true })
+  }, [hash, lang, navigate])
 
   return (
     <>
@@ -38,28 +68,88 @@ function Site() {
       <ScrollProgress />
       <Navbar />
       <main id="main">
-        <Hero />
-        <About />
-        <Projects />
-        <Skills />
-        <Experience />
-        <Contact />
+        <Outlet />
       </main>
       <Footer />
     </>
   )
 }
 
+function SectionRoute({ page, lang }: { page: SectionPage; lang: Lang }) {
+  const Section = SECTIONS[page]
+  return (
+    <>
+      <Seo seo={seoFor(page, lang)} />
+      <Section />
+    </>
+  )
+}
+
+function LabRoute({ lang }: { lang: Lang }) {
+  return (
+    <LanguageProvider lang={lang}>
+      <Seo seo={seoFor('lab', lang)} />
+      <Suspense fallback={null}>
+        <OceanPage />
+      </Suspense>
+    </LanguageProvider>
+  )
+}
+
+function NotFound() {
+  const { t, lang } = useLanguage()
+  return (
+    <>
+      <Seo seo={seoFor('notFound', lang)} />
+      <section className="section-shell flex min-h-[70vh] flex-col items-center justify-center gap-6 py-32 text-center">
+        <p className="font-mono text-6xl font-bold neon-text">404</p>
+        <h1 className="font-display text-2xl font-bold text-ink">{t.pages.notFound.description}</h1>
+        <Link
+          to={pathFor('home', lang)}
+          className="rounded-full border border-neon/40 bg-neon/10 px-6 py-3 text-sm text-neon hover:bg-neon/20"
+        >
+          {t.pages.notFound.back}
+        </Link>
+      </section>
+    </>
+  )
+}
+
+function NotFoundRoute() {
+  const { pathname } = useLocation()
+  return (
+    <LanguageProvider lang={langFromPath(pathname)}>
+      <PortfolioLayout />
+    </LanguageProvider>
+  )
+}
+
 export default function App() {
   return (
-    <LanguageProvider>
-      {isOceanPath(window.location.pathname) ? (
-        <Suspense fallback={null}>
-          <OceanPage />
-        </Suspense>
-      ) : (
-        <Site />
-      )}
-    </LanguageProvider>
+    <Routes>
+      {LANGS.map((lang) => (
+        <Route
+          key={lang}
+          element={
+            <LanguageProvider lang={lang}>
+              <PortfolioLayout />
+            </LanguageProvider>
+          }
+        >
+          {SECTION_PAGES.map((page) => (
+            <Route key={page} path={pathFor(page, lang)} element={<SectionRoute page={page} lang={lang} />} />
+          ))}
+        </Route>
+      ))}
+      {LANGS.map((lang) => (
+        <Route key={`lab-${lang}`} path={pathFor('lab', lang)} element={<LabRoute lang={lang} />} />
+      ))}
+      {Object.entries(LEGACY_PATHS).map(([from, to]) => (
+        <Route key={from} path={from} element={<Navigate to={to} replace />} />
+      ))}
+      <Route element={<NotFoundRoute />}>
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }

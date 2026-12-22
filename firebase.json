@@ -2,8 +2,15 @@
   "hosting": {
     "public": "dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "trailingSlash": false,
     "redirects": [
-      { "source": "/resume.pdf", "destination": "/Abdulmajid_Sharipov_Frontend_CV.pdf", "type": 301 }
+      { "source": "/resume.pdf", "destination": "/Abdulmajid_Sharipov_Fullstack_CV.pdf", "type": 301 },
+      { "source": "/ocean", "destination": "/3d-lab", "type": 301 },
+      { "source": "/about", "destination": "/haqimda", "type": 301 },
+      { "source": "/projects", "destination": "/loyihalar", "type": 301 },
+      { "source": "/skills", "destination": "/konikmalar", "type": 301 },
+      { "source": "/experience", "destination": "/tajriba", "type": 301 },
+      { "source": "/contact", "destination": "/boglanish", "type": 301 }
     ],
     "rewrites": [
       {

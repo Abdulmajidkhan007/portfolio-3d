@@ -1,4 +1,4 @@
-export type Lang = 'uz' | 'en'
+export type Lang = 'uz' | 'en' | 'ru'
 
 /** A string that exists in both site languages. */
 export type Localized = Record<Lang, string>

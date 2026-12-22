@@ -1,74 +1,35 @@
-import { createContext, use, useCallback, useEffect, useMemo, useState } from 'react'
+import { createContext, use, useMemo } from 'react'
 import type { ReactNode } from 'react'
 import type { Lang, Localized } from '@/types'
 import { uz } from './uz'
 import type { Dictionary } from './uz'
 import { en } from './en'
+import { ru } from './ru'
 
-const dictionaries: Record<Lang, Dictionary> = { uz, en }
-const STORAGE_KEY = 'portfolio-lang'
+export const dictionaries: Record<Lang, Dictionary> = { uz, en, ru }
 
 interface LanguageValue {
   lang: Lang
   t: Dictionary
-  setLang: (lang: Lang) => void
-  toggleLang: () => void
   /** Pick the current language out of a `Localized` value from content.ts. */
   pick: (value: Localized) => string
 }
 
 const LanguageContext = createContext<LanguageValue | null>(null)
 
-function readInitialLang(): Lang {
-  if (typeof window === 'undefined') return 'uz'
-  const stored = window.localStorage.getItem(STORAGE_KEY)
-  if (stored === 'uz' || stored === 'en') return stored
-  // Uzbek is the site default; visitors switch to English from the navbar.
-  return 'uz'
-}
-
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(readInitialLang)
-
-  const setLang = useCallback((next: Lang) => {
-    setLangState(next)
-    window.localStorage.setItem(STORAGE_KEY, next)
-  }, [])
-
-  const toggleLang = useCallback(() => {
-    setLangState((current) => {
-      const next: Lang = current === 'uz' ? 'en' : 'uz'
-      window.localStorage.setItem(STORAGE_KEY, next)
-      return next
-    })
-  }, [])
-
-  // Keep the document in sync so screen readers and search engines agree
-  // with what is rendered.
-  useEffect(() => {
-    const dict = dictionaries[lang]
-    document.documentElement.lang = lang
-    document.title = dict.meta.title
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute('content', dict.meta.description)
-    document
-      .querySelector('meta[property="og:title"]')
-      ?.setAttribute('content', dict.meta.title)
-    document
-      .querySelector('meta[property="og:description"]')
-      ?.setAttribute('content', dict.meta.description)
-  }, [lang])
-
+/**
+ * The language comes from the URL (/ is Uzbek, /en/... English), so the
+ * prerendered HTML and the running app always agree. Switching language is a
+ * navigation, see LanguageToggle.
+ */
+export function LanguageProvider({ lang, children }: { lang: Lang; children: ReactNode }) {
   const value = useMemo<LanguageValue>(
     () => ({
       lang,
       t: dictionaries[lang],
-      setLang,
-      toggleLang,
       pick: (localized: Localized) => localized[lang],
     }),
-    [lang, setLang, toggleLang],
+    [lang],
   )
 
   return <LanguageContext value={value}>{children}</LanguageContext>

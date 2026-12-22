@@ -20,7 +20,7 @@ import { isUnderwater, underwaterFog } from '@/features/ocean/lib/underwater'
 import { WakeEmitter, wakeStrength } from '@/features/ocean/lib/wake'
 import { hullPose, waveHeight } from '@/features/ocean/lib/waves'
 import { oceanStrings } from '@/features/ocean/i18n'
-import { isOceanPath } from '@/routes'
+import { matchRoute } from '@/routes'
 import type { BoatControls, BoatState } from '@/features/ocean/types'
 
 const run = (state: BoatState, controls: BoatControls, seconds: number, dt = 1 / 60) => {
@@ -210,11 +210,11 @@ describe('underwater', () => {
 })
 
 describe('routing', () => {
-  it('matches /ocean with or without a trailing slash, and nothing else', () => {
-    expect(isOceanPath('/ocean')).toBe(true)
-    expect(isOceanPath('/ocean/')).toBe(true)
-    expect(isOceanPath('/')).toBe(false)
-    expect(isOceanPath('/oceanic')).toBe(false)
+  it('matches /3d-lab with or without a trailing slash, and nothing else', () => {
+    expect(matchRoute('/3d-lab')?.page).toBe('lab')
+    expect(matchRoute('/3d-lab/')?.page).toBe('lab')
+    expect(matchRoute('/en/3d-lab')?.page).toBe('lab')
+    expect(matchRoute('/3d-labs')).toBeNull()
   })
 })
 

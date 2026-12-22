@@ -17,7 +17,8 @@ interface NetworkInformation {
  * slow link it is pure added latency.
  */
 export function introAlreadySeen() {
-  if (typeof window === 'undefined') return false
+  // Prerendered HTML never carries the intro overlay: crawlers read the page.
+  if (typeof window === 'undefined') return true
   if (window.sessionStorage.getItem(SESSION_KEY) === '1') return true
 
   const connection = (navigator as Navigator & { connection?: NetworkInformation }).connection
