@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { Link } from 'react-router'
 import LanguageToggle from '@/components/LanguageToggle'
 import ThemeToggle from '@/components/ThemeToggle'
 import { useLanguage } from '@/i18n/LanguageContext'
 import { useOceanStrings } from '../hooks/useOceanStrings'
 import type { OceanStrings } from '../i18n'
 import { cn } from '@/utils/cn'
+import { pathFor } from '@/routes'
 import type { BoatInput } from '../lib/boatInput'
 import { QUALITY_PREFERENCES, isQualityPreference } from '../lib/quality'
 import type { CameraMode, OceanQuality, QualityPreference } from '../types'
@@ -51,7 +53,7 @@ export default function OceanHud({
   reducedMotion,
   fps,
 }: Props) {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const copy = useOceanStrings()
   // Phones start with the help folded away: it would cover half the sea.
   const [helpOpen, setHelpOpen] = useState(!touch)
@@ -61,11 +63,11 @@ export default function OceanHud({
   return (
     <div className="pointer-events-none absolute inset-0 flex flex-col justify-between p-3 sm:p-5">
       <header className="pointer-events-auto flex items-center justify-between gap-2">
-        <a href="/" className={cn(chip, 'flex items-center gap-2')}>
+        <Link to={pathFor('home', lang)} className={cn(chip, 'flex items-center gap-2')}>
           <span aria-hidden>←</span>
           <span className="hidden sm:inline">{copy.back}</span>
           <span className="sm:hidden">Portfolio</span>
-        </a>
+        </Link>
         <h1 className={cn(panel, 'hidden px-4 py-2 font-display text-sm font-semibold md:block')}>
           <span className="neon-text">{t.nav.lab}</span>
           <span className="text-muted"> · </span>

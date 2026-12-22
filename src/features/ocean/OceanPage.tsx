@@ -47,14 +47,6 @@ export default function OceanPage() {
   )
   useBoatKeyboard(input, toggleCamera)
 
-  useEffect(() => {
-    const previous = document.title
-    document.title = copy.pageTitle
-    return () => {
-      document.title = previous
-    }
-  }, [copy])
-
   const handleReady = useCallback(() => setReady(true), [])
   const handleFps = useCallback(
     (sample: number) => {

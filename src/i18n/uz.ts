@@ -1,8 +1,44 @@
 export const uz = {
-  meta: {
-    title: 'Abdulmajid Sharipov | Full-stack Developer',
-    description:
-      'Full-stack dasturchi: React 19, TypeScript, Next.js, React Native, NestJS va PostgreSQL. Google Playda ilova, 5 ta jonli loyiha.',
+  /** Har sahifaning <title> va description'i (route'lar: src/routes.ts). */
+  pages: {
+    home: {
+      title: 'Abdulmajid Sharipov | Full-stack Developer',
+      description:
+        'Full-stack dasturchi: React 19, TypeScript, Next.js, React Native, NestJS va PostgreSQL. Google Playda ilova, 5 ta jonli loyiha.',
+    },
+    about: {
+      title: 'Men haqimda | Abdulmajid Sharipov',
+      description:
+        'Qoʻqonlik full-stack dasturchi: veb, React Native mobil ilova va NestJS + PostgreSQL backend. 2 yil dasturlashda, 6 ta loyiha va ilova.',
+    },
+    projects: {
+      title: 'Loyihalar | Abdulmajid Sharipov',
+      description:
+        'Gashtak messenjeri, Google Playdagi Memory Game, Lahza, Organick, Hamyon va boshqa loyihalar: holati, stack va jonli havolalar.',
+    },
+    skills: {
+      title: 'Koʻnikmalar | Abdulmajid Sharipov',
+      description:
+        'React 19, TypeScript, Next.js 16, React Native (bare CLI), Node.js/NestJS, PostgreSQL/Prisma 7 va Three.js.',
+    },
+    experience: {
+      title: 'Tajriba | Abdulmajid Sharipov',
+      description:
+        'A.L.I.A. oʻquv markazi CRM frontend team lead, freelance e-commerce va mustaqil full-stack loyihalar.',
+    },
+    contact: {
+      title: 'Bogʻlanish | Abdulmajid Sharipov',
+      description: 'Loyiha yoki ish taklifi boʻyicha yozing: Telegram, email yoki telefon. 24 soat ichida javob beraman.',
+    },
+    lab: {
+      title: '3D Lab · Okean | Abdulmajid Sharipov',
+      description: 'Three.js bilan qurilgan interaktiv okean sahnasi: qayiqni boshqaring, suv ostiga shoʻngʻing.',
+    },
+    notFound: {
+      title: 'Sahifa topilmadi | Abdulmajid Sharipov',
+      description: 'Bunday sahifa yoʻq.',
+      back: 'Bosh sahifaga qaytish',
+    },
   },
 
   nav: {

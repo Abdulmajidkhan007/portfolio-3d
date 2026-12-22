@@ -6,7 +6,8 @@ import { useTypewriter } from '@/hooks/useTypewriter'
 import { useMousePosition } from '@/hooks/useMousePosition'
 import { useHasFinePointer } from '@/hooks/useMediaQuery'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
-import { scrollToSection } from '@/hooks/useLenis'
+import { Link } from 'react-router'
+import { pathFor } from '@/routes'
 import { gsap } from '@/utils/animations'
 import Deferred3D from './three/Deferred3D'
 import { ParticleFallback } from './three/fallbacks'
@@ -150,37 +151,34 @@ export default function Hero() {
           </p>
 
           <div data-hero-cta className="mt-10 flex flex-wrap items-center gap-4">
-            <button
-              type="button"
-              onClick={() => scrollToSection('projects')}
+            <Link
+              to={pathFor('projects', lang)}
               className="group relative overflow-hidden rounded-full bg-gradient-to-r from-neon to-cyan px-7 py-3.5 font-medium text-bg transition-shadow hover:shadow-neon"
             >
               <span className="relative z-10">{t.hero.cta}</span>
               <span className="absolute inset-0 -translate-x-full bg-white/25 transition-transform duration-500 group-hover:translate-x-0" />
-            </button>
+            </Link>
 
-            <button
-              type="button"
-              onClick={() => scrollToSection('contact')}
+            <Link
+              to={pathFor('contact', lang)}
               className="rounded-full border border-line px-7 py-3.5 font-medium text-ink transition-colors hover:border-cyan/50 hover:text-cyan"
             >
               {t.hero.ctaSecondary}
-            </button>
+            </Link>
           </div>
         </div>
       </div>
 
-      <button
-        type="button"
+      <Link
+        to={pathFor('about', lang)}
         data-hero-scroll
-        onClick={() => scrollToSection('about')}
         className="absolute inset-x-0 bottom-7 mx-auto flex w-fit flex-col items-center gap-2 text-muted transition-colors hover:text-neon"
       >
         <span className="font-mono text-[10px] tracking-[0.3em] uppercase">{t.hero.scroll}</span>
         <span className="flex h-9 w-5 items-start justify-center rounded-full border border-current p-1">
           <span className="h-1.5 w-1 animate-bounce rounded-full bg-current" />
         </span>
-      </button>
+      </Link>
     </section>
   )
 }

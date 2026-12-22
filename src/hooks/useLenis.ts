@@ -57,6 +57,12 @@ export function scrollToSection(id: string) {
   }
 }
 
+/** Jumps to the top without animation, for a new page after navigation. */
+export function jumpToTop() {
+  if (lenis) lenis.scrollTo(0, { immediate: true })
+  else window.scrollTo(0, 0)
+}
+
 export function scrollToTop() {
   if (lenis) lenis.scrollTo(0, { duration: 1.2 })
   else window.scrollTo({ top: 0, behavior: 'smooth' })
