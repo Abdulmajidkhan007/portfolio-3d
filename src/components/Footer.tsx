@@ -1,9 +1,11 @@
+import { Link } from 'react-router'
 import { useLanguage } from '@/i18n/LanguageContext'
 import { content } from '@/data/content'
 import { scrollToTop } from '@/hooks/useLenis'
+import { pathFor } from '@/routes'
 
 export default function Footer() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const year = new Date().getFullYear()
 
   return (
@@ -33,6 +35,9 @@ export default function Footer() {
                 {social.label}
               </a>
             ))}
+          <Link to={pathFor('links', lang)} className="text-sm text-neon transition-opacity hover:opacity-80">
+            {t.links.all}
+          </Link>
         </nav>
 
         <button

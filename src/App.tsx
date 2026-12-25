@@ -14,9 +14,10 @@ import Projects from '@/components/Projects'
 import Skills from '@/components/Skills'
 import Experience from '@/components/Experience'
 import Contact from '@/components/Contact'
+import Links from '@/components/Links'
 import Footer from '@/components/Footer'
 import Seo from '@/components/Seo'
-import { LANGS, LEGACY_PATHS, SECTION_PAGES, langFromPath, pageFromLegacyHash, pathFor } from '@/routes'
+import { LANGS, LEGACY_PATHS, SECTION_PAGES, langFromPath, matchRoute, pageFromLegacyHash, pathFor } from '@/routes'
 import type { SectionPage } from '@/routes'
 import { seoFor } from '@/seo'
 import type { Lang } from '@/types'
@@ -40,12 +41,14 @@ const SECTIONS: Record<SectionPage, ComponentType> = {
   skills: Skills,
   experience: Experience,
   contact: Contact,
+  links: Links,
 }
 
 function PortfolioLayout() {
   const { lang } = useLanguage()
-  const [intro, setIntro] = useState(() => !introAlreadySeen())
   const { pathname, hash } = useLocation()
+  // People open the links page from a bio; they came for a link, not the intro.
+  const [intro, setIntro] = useState(() => matchRoute(pathname)?.page !== 'links' && !introAlreadySeen())
   const navigationType = useNavigationType()
   const navigate = useNavigate()
   useLenis()

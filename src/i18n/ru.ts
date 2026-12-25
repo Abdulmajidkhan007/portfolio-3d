@@ -31,6 +31,10 @@ export const ru: Dictionary = {
       title: 'Контакты | Abdulmajid Sharipov',
       description: 'Напишите о проекте или предложении работы: Telegram, email или телефон. Отвечаю в течение 24 часов.',
     },
+    links: {
+      title: 'Ссылки | Abdulmajid Sharipov',
+      description: 'Все сайты, приложения, игры и каналы Abdulmajid Sharipov, с кратким описанием каждого.',
+    },
     lab: {
       title: '3D Lab · Океан | Abdulmajid Sharipov',
       description: 'Интерактивная сцена океана на Three.js: управляйте лодкой и ныряйте под воду.',
@@ -49,6 +53,7 @@ export const ru: Dictionary = {
     skills: 'Навыки',
     experience: 'Опыт',
     contact: 'Контакты',
+    links: 'Ссылки',
     menu: 'Меню',
     close: 'Закрыть',
     switchLanguage: 'Сменить язык',
@@ -162,6 +167,13 @@ export const ru: Dictionary = {
       messageShort: 'Минимум 10 символов',
     },
     directTitle: 'Напрямую',
+  },
+
+  links: {
+    eyebrow: 'Ссылки',
+    title: 'Всё в одном месте',
+    subtitle: 'Коротко о том, что делает каждая ссылка.',
+    all: 'Все ссылки',
   },
 
   footer: {

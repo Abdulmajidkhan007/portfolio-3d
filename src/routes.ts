@@ -7,11 +7,11 @@ import type { Lang } from '@/types'
  */
 export const LANGS = ['uz', 'en', 'ru'] as const satisfies readonly Lang[]
 
-export const PAGES = ['home', 'about', 'projects', 'skills', 'experience', 'contact', 'lab'] as const
+export const PAGES = ['home', 'about', 'projects', 'skills', 'experience', 'contact', 'links', 'lab'] as const
 export type Page = (typeof PAGES)[number]
 
 /** Pages that live inside the portfolio layout (navbar, footer). */
-export const SECTION_PAGES = ['home', 'about', 'projects', 'skills', 'experience', 'contact'] as const
+export const SECTION_PAGES = ['home', 'about', 'projects', 'skills', 'experience', 'contact', 'links'] as const
 export type SectionPage = (typeof SECTION_PAGES)[number]
 
 export const SITE_URL = 'https://abdulmajid.uz'
@@ -26,6 +26,7 @@ const SLUGS: Record<Lang, Record<Page, string>> = {
     skills: 'konikmalar',
     experience: 'tajriba',
     contact: 'boglanish',
+    links: 'havolalar',
     lab: '3d-lab',
   },
   en: {
@@ -35,6 +36,7 @@ const SLUGS: Record<Lang, Record<Page, string>> = {
     skills: 'skills',
     experience: 'experience',
     contact: 'contact',
+    links: 'links',
     lab: '3d-lab',
   },
   ru: {
@@ -44,6 +46,7 @@ const SLUGS: Record<Lang, Record<Page, string>> = {
     skills: 'skills',
     experience: 'experience',
     contact: 'contact',
+    links: 'links',
     lab: '3d-lab',
   },
 }
@@ -91,6 +94,7 @@ export const LEGACY_PATHS: Readonly<Record<string, string>> = {
   '/skills': pathFor('skills', 'uz'),
   '/experience': pathFor('experience', 'uz'),
   '/contact': pathFor('contact', 'uz'),
+  '/links': pathFor('links', 'uz'),
 }
 
 /** `/#contact` style links from the one-page site. */

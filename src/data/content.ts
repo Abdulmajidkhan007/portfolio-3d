@@ -419,6 +419,109 @@ export const content: SiteContent = {
       handle: 'abdulmajidsharipovish@gmail.com',
     },
   ],
+
+  /** The /havolalar page: every public link, grouped, with a line on what it does. */
+  links: [
+    {
+      id: 'games',
+      title: { uz: 'Oʻyinlar', en: 'Games', ru: 'Игры' },
+      items: [
+        {
+          title: 'Vodiy: Tirik Shahar',
+          href: 'https://vodiy.nafisoft.uz',
+          label: 'vodiy.nafisoft.uz',
+          description: { uz: 'Qoʻqon haqida onlayn 3D oʻyin: bozorda savdolashing, taksi haydang, odamlar sizni eslab qoladi. Brauzerda oʻynaladi.', en: 'An online 3D game about Kokand: haggle at the bazaar, drive a taxi, and people remember what you did. Plays in the browser.', ru: 'Онлайн 3D-игра о Коканде: торгуйтесь на базаре, водите такси, а жители запоминают ваши поступки. Играется в браузере.' },
+          badge: { uz: 'Yopiq sinovda', en: 'Closed testing', ru: 'Закрытый тест' },
+        },
+        {
+          title: 'Memory Game (Android)',
+          href: 'https://play.google.com/store/apps/details?id=uz.nafi.memorygame',
+          label: 'Google Play',
+          description: { uz: 'Xotira oʻyini: bir xil juft kartalarni toping. Google Playdan oʻrnating.', en: 'A memory game: find the matching pairs. Install it from Google Play.', ru: 'Игра на память: находите одинаковые пары. Установка из Google Play.' },
+        },
+        {
+          title: 'Memory Game (Web)',
+          href: 'https://memory.nafisoft.uz',
+          label: 'memory.nafisoft.uz',
+          description: { uz: 'Oʻsha oʻyinning brauzer nusxasi, oʻrnatish shart emas.', en: 'The same game in the browser, nothing to install.', ru: 'Та же игра в браузере, без установки.' },
+        },
+      ],
+    },
+    {
+      id: 'apps',
+      title: { uz: 'Ilovalar va xizmatlar', en: 'Apps and services', ru: 'Приложения и сервисы' },
+      items: [
+        {
+          title: 'Gashtak',
+          href: 'https://gashtak-app.uz',
+          label: 'gashtak-app.uz',
+          description: { uz: 'Oʻzbekcha messenjer: yozishmalar, guruhlar va kanallar.', en: 'An Uzbek messenger: chats, groups and channels.', ru: 'Узбекский мессенджер: чаты, группы и каналы.' },
+          badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
+        },
+        {
+          title: 'Lahza',
+          href: 'https://lahza-app.uz',
+          label: 'lahza-app.uz',
+          description: { uz: 'Rasm va qisqa videolarni ulashadigan ijtimoiy ilova.', en: 'A social app for sharing photos and short videos.', ru: 'Социальное приложение для фото и коротких видео.' },
+          badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
+        },
+        {
+          title: 'ALIA',
+          href: 'https://alia.uz',
+          label: 'alia.uz',
+          description: { uz: 'Oʻquv markazlari uchun CRM. Jamoaviy loyiha, men frontend qismidaman.', en: 'A CRM for training centers. A team project; I work on the frontend.', ru: 'CRM для учебных центров. Командный проект, я отвечаю за фронтенд.' },
+        },
+      ],
+    },
+    {
+      id: 'order',
+      title: { uz: 'Dastur buyurtma qilish', en: 'Order software', ru: 'Заказать разработку' },
+      items: [
+        {
+          title: 'NafiSoft',
+          href: 'https://nafisoft.uz',
+          label: 'nafisoft.uz',
+          description: { uz: 'Doʻkon va biznes uchun sayt, Telegram bot va ilova: xizmatlar va namunalar.', en: 'Websites, Telegram bots and apps for shops and businesses: services and samples.', ru: 'Сайты, Telegram-боты и приложения для магазинов и бизнеса: услуги и примеры.' },
+        },
+        {
+          title: 'NafiSoft Telegram',
+          href: 'https://t.me/NafiSoftUz',
+          label: 't.me/NafiSoftUz',
+          description: { uz: 'Xizmatlar va yangi ishlar haqida kanal.', en: 'A channel about the services and new work.', ru: 'Канал об услугах и новых работах.' },
+        },
+      ],
+    },
+    {
+      id: 'follow',
+      title: { uz: 'Kuzatib boring', en: 'Follow', ru: 'Подписаться' },
+      items: [
+        {
+          title: 'YouTube',
+          href: 'https://www.youtube.com/@AbdulmajidkhanUz',
+          label: '@AbdulmajidkhanUz',
+          description: { uz: 'Oʻyin va ilovalarni qanday qurayotganim haqida videolar.', en: 'Videos on how I build games and apps.', ru: 'Видео о том, как я делаю игры и приложения.' },
+        },
+        {
+          title: 'Telegram blog',
+          href: 'https://t.me/AbdulmajidSharipov',
+          label: 't.me/AbdulmajidSharipov',
+          description: { uz: 'IT, AI va shaxsiy fikrlar.', en: 'IT, AI and personal notes.', ru: 'IT, AI и личные заметки.' },
+        },
+        {
+          title: 'GitHub',
+          href: 'https://github.com/Abdulmajidkhan007',
+          label: 'github.com/Abdulmajidkhan007',
+          description: { uz: 'Ochiq kodli loyihalarim.', en: 'My open-source projects.', ru: 'Мои проекты с открытым кодом.' },
+        },
+        {
+          title: 'LinkedIn',
+          href: 'https://linkedin.com/in/abdulmajid-sharipov-profile',
+          label: '/in/abdulmajid-sharipov-profile',
+          description: { uz: 'Ish tajribam va kasbiy aloqa.', en: 'Work experience and professional contact.', ru: 'Опыт работы и деловые контакты.' },
+        },
+      ],
+    },
+  ],
 }
 
 export const projectCategories = ['all', 'web', '3d', 'mobile', 'tool'] as const

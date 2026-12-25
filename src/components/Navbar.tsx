@@ -44,6 +44,8 @@ export default function Navbar() {
   }
 
   const links = SECTION_PAGES.map((id) => ({ id, to: pathFor(id, lang), label: t.nav[id] }))
+  // The desktop bar has no room for one more item; the footer links there instead.
+  const desktopLinks = links.filter((link) => link.id !== 'links')
 
   return (
     <>
@@ -64,7 +66,7 @@ export default function Navbar() {
           </Link>
 
           <ul className="hidden items-center gap-1 lg:flex">
-            {links.map((link) => (
+            {desktopLinks.map((link) => (
               <li key={link.id}>
                 <Link
                   to={link.to}
