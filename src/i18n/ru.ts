@@ -108,6 +108,7 @@ export const ru: Dictionary = {
     },
     live: 'Открыть',
     app: 'Скачать приложение',
+    video: 'Трейлер',
     code: 'Код',
     gitlab: 'GitLab',
     private: 'Private',

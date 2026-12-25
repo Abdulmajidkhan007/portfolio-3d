@@ -9,7 +9,7 @@ interface Props {
   className?: string
 }
 
-/** Shared section header so every section announces itself the same way. */
+/** Shared section header. Every section is its own page, so its title is the page's h1. */
 export default function SectionHeading({
   eyebrow,
   title,
@@ -26,9 +26,9 @@ export default function SectionHeading({
       className={cn('max-w-2xl', align === 'center' && 'mx-auto text-center', className)}
     >
       <p className="font-mono text-xs tracking-[0.3em] text-neon uppercase">{eyebrow}</p>
-      <h2 className="mt-4 font-display text-3xl leading-tight font-bold text-balance sm:text-4xl lg:text-5xl">
+      <h1 className="mt-4 font-display text-3xl leading-tight font-bold text-balance sm:text-4xl lg:text-5xl">
         {title}
-      </h2>
+      </h1>
       {subtitle && <p className="mt-4 text-base leading-relaxed text-muted">{subtitle}</p>}
       <div
         className={cn(
