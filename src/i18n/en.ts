@@ -109,6 +109,7 @@ export const en: Dictionary = {
     },
     live: 'Live demo',
     app: 'Get the app',
+    video: 'Trailer',
     code: 'Code',
     gitlab: 'GitLab',
     private: 'Private',

@@ -22,6 +22,8 @@ export interface Project {
   live?: string
   /** Where the mobile build can be installed from — store page or APK. */
   app?: string
+  /** Trailer or demo video. */
+  video?: string
   repo?: string
   /** Closed-source: the card shows a "Private" badge instead of a code link. */
   private?: boolean

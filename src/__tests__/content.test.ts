@@ -33,7 +33,7 @@ describe('resume', () => {
 })
 
 describe('private repositories', () => {
-  const privateRepos = /atoyo-e-commerce|savdo-crm|lahza|gashtak|memory-game|bichim|Organick_org/i
+  const privateRepos = /atoyo-e-commerce|savdo-crm|lahza|gashtak|memory-game|bichim|Organick_org|vodiy|mahalliy-uyin|rn-r-e-commerce/i
 
   it('never get a code link', () => {
     for (const project of content.projects) {
@@ -60,6 +60,12 @@ describe('projects', () => {
       expect(project.year).toBeGreaterThanOrEqual(2015)
       expect(project.year).toBeLessThanOrEqual(new Date().getFullYear() + 1)
     }
+  })
+})
+
+describe('current addresses', () => {
+  it('never links to the retired Firebase hosts', () => {
+    expect(JSON.stringify(content)).not.toMatch(/lumina-007app|kids-wear-007/)
   })
 })
 
@@ -96,7 +102,7 @@ describe('outbound links', () => {
   const placeholder = /^https?:\/\/(www\.)?(example\.(com|org)|linkedin\.com\/in\/?|t\.me\/?|twitter\.com\/?|x\.com\/?)$|example\.(com|org)/i
 
   const urls = [
-    ...content.projects.flatMap((project) => [project.live, project.repo, project.gitlab]),
+    ...content.projects.flatMap((project) => [project.live, project.app, project.video, project.repo, project.gitlab]),
     ...content.socials.map((social) => social.href),
     ...content.links.flatMap((group) => group.items.map((item) => item.href)),
   ].filter((value): value is string => typeof value === 'string')

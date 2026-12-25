@@ -108,6 +108,7 @@ export const uz = {
     },
     live: 'Jonli koʻrish',
     app: 'Ilovani yuklab olish',
+    video: 'Treyler',
     gitlab: 'GitLab',
     private: 'Private',
     privateNote:
