@@ -30,6 +30,10 @@ export const uz = {
       title: 'Bogʻlanish | Abdulmajid Sharipov',
       description: 'Loyiha yoki ish taklifi boʻyicha yozing: Telegram, email yoki telefon. 24 soat ichida javob beraman.',
     },
+    links: {
+      title: 'Havolalar | Abdulmajid Sharipov',
+      description: 'Abdulmajid Sharipovning barcha saytlari, ilovalari, oʻyinlari va kanallari: har biri nima ekani bilan.',
+    },
     lab: {
       title: '3D Lab · Okean | Abdulmajid Sharipov',
       description: 'Three.js bilan qurilgan interaktiv okean sahnasi: qayiqni boshqaring, suv ostiga shoʻngʻing.',
@@ -48,6 +52,7 @@ export const uz = {
     skills: 'Koʻnikmalar',
     experience: 'Tajriba',
     contact: 'Bogʻlanish',
+    links: 'Havolalar',
     menu: 'Menyu',
     close: 'Yopish',
     switchLanguage: 'Tilni almashtirish',
@@ -162,6 +167,13 @@ export const uz = {
       messageShort: 'Kamida 10 ta belgi kiriting',
     },
     directTitle: 'Toʻgʻridan-toʻgʻri',
+  },
+
+  links: {
+    eyebrow: 'Havolalar',
+    title: 'Hammasi bir joyda',
+    subtitle: 'Qaysi havola nima qilishi bir qatorda yozilgan.',
+    all: 'Barcha havolalar',
   },
 
   footer: {

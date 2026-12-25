@@ -98,6 +98,7 @@ describe('outbound links', () => {
   const urls = [
     ...content.projects.flatMap((project) => [project.live, project.repo, project.gitlab]),
     ...content.socials.map((social) => social.href),
+    ...content.links.flatMap((group) => group.items.map((item) => item.href)),
   ].filter((value): value is string => typeof value === 'string')
 
   it('has no placeholder or profile-less URLs', () => {

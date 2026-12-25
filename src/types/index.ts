@@ -68,6 +68,22 @@ export interface SocialLink {
   handle: string
 }
 
+export interface LinkItem {
+  title: string
+  href: string
+  /** Short, readable form of the URL shown on the card. */
+  label: string
+  description: Localized
+  /** Honest status when the product is not finished. */
+  badge?: Localized
+}
+
+export interface LinkGroup {
+  id: string
+  title: Localized
+  items: LinkItem[]
+}
+
 export interface SiteContent {
   profile: {
     name: string
@@ -100,4 +116,5 @@ export interface SiteContent {
   skills: Skill[]
   experience: ExperienceItem[]
   socials: SocialLink[]
+  links: LinkGroup[]
 }

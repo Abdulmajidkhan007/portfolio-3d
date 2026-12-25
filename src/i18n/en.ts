@@ -31,6 +31,10 @@ export const en: Dictionary = {
       title: 'Contact | Abdulmajid Sharipov',
       description: 'Write about a project or a job offer: Telegram, email or phone. I reply within 24 hours.',
     },
+    links: {
+      title: 'Links | Abdulmajid Sharipov',
+      description: "All of Abdulmajid Sharipov's sites, apps, games and channels, each with a line on what it does.",
+    },
     lab: {
       title: '3D Lab · Ocean | Abdulmajid Sharipov',
       description: 'An interactive ocean scene built with Three.js: steer the boat and dive under the water.',
@@ -49,6 +53,7 @@ export const en: Dictionary = {
     skills: 'Skills',
     experience: 'Experience',
     contact: 'Contact',
+    links: 'Links',
     menu: 'Menu',
     close: 'Close',
     switchLanguage: 'Switch language',
@@ -163,6 +168,13 @@ export const en: Dictionary = {
       messageShort: 'Please write at least 10 characters',
     },
     directTitle: 'Direct',
+  },
+
+  links: {
+    eyebrow: 'Links',
+    title: 'Everything in one place',
+    subtitle: 'One line on what each link does.',
+    all: 'All links',
   },
 
   footer: {

@@ -10,7 +10,8 @@
       { "source": "/projects", "destination": "/loyihalar", "type": 301 },
       { "source": "/skills", "destination": "/konikmalar", "type": 301 },
       { "source": "/experience", "destination": "/tajriba", "type": 301 },
-      { "source": "/contact", "destination": "/boglanish", "type": 301 }
+      { "source": "/contact", "destination": "/boglanish", "type": 301 },
+      { "source": "/links", "destination": "/havolalar", "type": 301 }
     ],
     "rewrites": [
       {

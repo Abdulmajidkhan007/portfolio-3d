@@ -55,6 +55,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://abdulmajid.uz/havolalar</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/havolalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/links" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/links" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/havolalar" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://abdulmajid.uz/3d-lab</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/3d-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/3d-lab" />
@@ -118,6 +127,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://abdulmajid.uz/en/links</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/havolalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/links" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/links" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/havolalar" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://abdulmajid.uz/en/3d-lab</loc>
     <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/3d-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/3d-lab" />
@@ -177,6 +195,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/contact" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/boglanish" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abdulmajid.uz/ru/links</loc>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://abdulmajid.uz/havolalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdulmajid.uz/en/links" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://abdulmajid.uz/ru/links" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdulmajid.uz/havolalar" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
