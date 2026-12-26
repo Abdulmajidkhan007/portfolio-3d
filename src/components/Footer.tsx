@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import { useLanguage } from '@/i18n/LanguageContext'
 import { content } from '@/data/content'
 import { scrollToTop } from '@/hooks/useLenis'
-import { pathFor } from '@/routes'
+import { CONTACT_ANCHOR, pathFor } from '@/routes'
 
 export default function Footer() {
   const { t, lang } = useLanguage()
@@ -20,23 +20,27 @@ export default function Footer() {
         </div>
 
         <nav aria-label="Social links" className="flex flex-wrap gap-x-6 gap-y-2">
-          {/* The footer is a pure link row, so entries without a URL are left out
-              rather than rendered as unclickable labels. */}
-          {content.socials
-            .filter((social): social is typeof social & { href: string } => social.href !== null)
-            .map((social) => (
+          {content.contacts
+            .flatMap((group) => group.items)
+            .filter((item) => item.footer)
+            .map((item) => (
               <a
-                key={social.label}
-                href={social.href}
-                target={social.href.startsWith('http') ? '_blank' : undefined}
+                key={item.href}
+                href={item.href}
+                target="_blank"
                 rel="noreferrer noopener"
                 className="text-sm text-muted transition-colors hover:text-neon"
               >
-                {social.label}
+                {item.title}
               </a>
             ))}
-          <Link to={pathFor('links', lang)} className="text-sm text-neon transition-opacity hover:opacity-80">
-            {t.links.all}
+          <Link
+            to={{ pathname: pathFor('links', lang), hash: CONTACT_ANCHOR }}
+            aria-label={t.links.more}
+            title={t.links.more}
+            className="-my-2 px-2 py-2 text-sm leading-none text-neon transition-opacity hover:opacity-80"
+          >
+            •••
           </Link>
         </nav>
 

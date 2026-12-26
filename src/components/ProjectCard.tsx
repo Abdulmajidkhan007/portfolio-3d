@@ -1,9 +1,11 @@
 import { useRef, useState } from 'react'
 import { motion } from 'framer-motion'
+import { Link } from 'react-router'
 import type { Project } from '@/types'
 import { useLanguage } from '@/i18n/LanguageContext'
 import { useHasFinePointer } from '@/hooks/useMediaQuery'
 import { useReducedMotion } from '@/hooks/useReducedMotion'
+import { pathFor } from '@/routes'
 
 /**
  * The 3D hover here is a CSS transform, not a WebGL scene: six live canvases
@@ -11,7 +13,7 @@ import { useReducedMotion } from '@/hooks/useReducedMotion'
  * `perspective` + `rotateX/rotateY` is composited on the GPU for free.
  */
 export default function ProjectCard({ project, index }: { project: Project; index: number }) {
-  const { t, pick } = useLanguage()
+  const { t, pick, lang } = useLanguage()
   const finePointer = useHasFinePointer()
   const reducedMotion = useReducedMotion()
   const cardRef = useRef<HTMLDivElement>(null)
@@ -173,6 +175,15 @@ export default function ProjectCard({ project, index }: { project: Project; inde
                 {t.projects.details}
                 <span aria-hidden>↗</span>
               </a>
+            )}
+            {project.links && (
+              <Link
+                to={{ pathname: pathFor('links', lang), hash: project.id }}
+                className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-ink"
+              >
+                {t.links.all}
+                <span aria-hidden>→</span>
+              </Link>
             )}
           </div>
         </div>

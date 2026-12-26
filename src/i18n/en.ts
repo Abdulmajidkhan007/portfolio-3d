@@ -174,8 +174,28 @@ export const en: Dictionary = {
   links: {
     eyebrow: 'Links',
     title: 'Everything in one place',
-    subtitle: 'One line on what each link does.',
+    subtitle: 'Projects first, contacts below. Every link of a project sits on one card.',
     all: 'All links',
+    projects: 'Projects',
+    contact: 'Contact',
+    more: 'Other networks and contacts',
+    categories: {
+      games: 'Games',
+      apps: 'Apps',
+      services: 'Services',
+    },
+    web: 'Web',
+    play: 'Google Play',
+    bot: 'Telegram bot',
+    demo: 'Demo',
+    noIos: 'No iOS app yet',
+    closedTest: 'App in closed testing',
+    testSteps: {
+      group: 'Join the testers group',
+      optIn: 'Press “Become a tester”',
+      install: 'Install it from Google Play',
+    },
+    testNote: 'Use the Google account of your phone for all three steps.',
   },
 
   footer: {

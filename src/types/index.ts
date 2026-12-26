@@ -5,6 +5,16 @@ export type Localized = Record<Lang, string>
 
 export type ProjectCategory = 'web' | '3d' | 'mobile' | 'tool'
 
+/** Headings of the /havolalar page. */
+export type LinkCategory = 'games' | 'apps' | 'services'
+
+/** An app in closed testing: three steps, in this order, before it installs. */
+export interface ClosedTest {
+  group: string
+  optIn: string
+  install: string
+}
+
 export interface Project {
   id: string
   title: string
@@ -22,6 +32,15 @@ export interface Project {
   live?: string
   /** Where the mobile build can be installed from — store page or APK. */
   app?: string
+  /** The app is in closed testing, so a plain store link would only show an error. */
+  closedTest?: ClosedTest
+  /** There is an Android app but no iOS one, and visitors ask. */
+  noIos?: boolean
+  /** Playable copy with sample data. */
+  demo?: string
+  telegramBot?: string
+  /** Present on projects that get a card on /havolalar. */
+  links?: { category: LinkCategory; brief: Localized; badge?: Localized }
   /** Trailer or demo video. */
   video?: string
   repo?: string
@@ -75,9 +94,9 @@ export interface LinkItem {
   href: string
   /** Short, readable form of the URL shown on the card. */
   label: string
-  description: Localized
-  /** Honest status when the product is not finished. */
-  badge?: Localized
+  description?: Localized
+  /** Shown in the footer too. */
+  footer?: boolean
 }
 
 export interface LinkGroup {
@@ -118,5 +137,5 @@ export interface SiteContent {
   skills: Skill[]
   experience: ExperienceItem[]
   socials: SocialLink[]
-  links: LinkGroup[]
+  contacts: LinkGroup[]
 }

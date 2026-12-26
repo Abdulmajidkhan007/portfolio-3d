@@ -2,6 +2,7 @@ import { existsSync } from 'node:fs'
 import { fileURLToPath, URL } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { content, projectCategories } from '@/data/content'
+import { CONTACT_ANCHOR, pageFromLegacyHash } from '@/routes'
 
 const publicPath = (assetPath: string) =>
   fileURLToPath(new URL(`../../public${assetPath}`, import.meta.url))
@@ -102,9 +103,18 @@ describe('outbound links', () => {
   const placeholder = /^https?:\/\/(www\.)?(example\.(com|org)|linkedin\.com\/in\/?|t\.me\/?|twitter\.com\/?|x\.com\/?)$|example\.(com|org)/i
 
   const urls = [
-    ...content.projects.flatMap((project) => [project.live, project.app, project.video, project.repo, project.gitlab]),
+    ...content.projects.flatMap((project) => [
+      project.live,
+      project.app,
+      project.video,
+      project.repo,
+      project.gitlab,
+      project.demo,
+      project.telegramBot,
+      ...Object.values(project.closedTest ?? {}),
+    ]),
     ...content.socials.map((social) => social.href),
-    ...content.links.flatMap((group) => group.items.map((item) => item.href)),
+    ...content.contacts.flatMap((group) => group.items.map((item) => item.href)),
   ].filter((value): value is string => typeof value === 'string')
 
   it('has no placeholder or profile-less URLs', () => {
@@ -113,6 +123,31 @@ describe('outbound links', () => {
 
   it.each(urls)('%s is absolute and parseable', (url) => {
     expect(() => new URL(url)).not.toThrow()
+  })
+})
+
+describe('links page', () => {
+  const linked = content.projects.filter((project) => project.links)
+
+  it('gives every listed project something to open', () => {
+    for (const project of linked) {
+      expect(project.live ?? project.app ?? project.demo, project.id).toBeDefined()
+    }
+  })
+
+  it('never offers a store link next to a closed test', () => {
+    for (const project of linked) expect(project.app && project.closedTest, project.id).toBeFalsy()
+  })
+
+  it('has anchors that no old one-page hash takes over', () => {
+    for (const id of [CONTACT_ANCHOR, ...linked.map((project) => project.id)]) {
+      expect(pageFromLegacyHash(`#${id}`)).toBeNull()
+    }
+  })
+
+  it('keeps the footer to three or four networks', () => {
+    const footer = content.contacts.flatMap((group) => group.items).filter((item) => item.footer)
+    expect(footer.map((item) => item.title)).toEqual(['Telegram', 'YouTube', 'LinkedIn', 'GitHub'])
   })
 })
 

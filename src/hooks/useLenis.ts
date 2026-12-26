@@ -51,7 +51,10 @@ export function scrollToSection(id: string) {
   if (!target) return
 
   if (lenis) {
-    lenis.scrollTo(target, { offset: -72, duration: 1.2 })
+    // The page may have just changed under Lenis; its cached height is stale then.
+    lenis.resize()
+    // The gap under the fixed navbar is the target's own scroll-margin.
+    lenis.scrollTo(target, { duration: 1.2 })
   } else {
     target.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }

@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import type { ComponentType } from 'react'
 import { Link, Navigate, Outlet, Route, Routes, useLocation, useNavigate, useNavigationType } from 'react-router'
 import { LanguageProvider, useLanguage } from '@/i18n/LanguageContext'
-import { jumpToTop, useLenis } from '@/hooks/useLenis'
+import { jumpToTop, scrollToSection, useLenis } from '@/hooks/useLenis'
 import Navbar from '@/components/Navbar'
 import ScrollProgress from '@/components/ScrollProgress'
 import CustomCursor from '@/components/CustomCursor'
@@ -46,17 +46,22 @@ const SECTIONS: Record<SectionPage, ComponentType> = {
 
 function PortfolioLayout() {
   const { lang } = useLanguage()
-  const { pathname, hash } = useLocation()
+  const { pathname, hash, key } = useLocation()
   // People open the links page from a bio; they came for a link, not the intro.
   const [intro, setIntro] = useState(() => matchRoute(pathname)?.page !== 'links' && !introAlreadySeen())
   const navigationType = useNavigationType()
   const navigate = useNavigate()
   useLenis()
 
-  // A new page starts at the top; Back/Forward keep the browser's position.
+  // A new page starts at the top, or at the card its hash names (/links#vodiy).
+  // Back/Forward keep the browser's position; the first load is a POP as well,
+  // told apart by its key.
   useEffect(() => {
-    if (navigationType !== 'POP') jumpToTop()
-  }, [pathname, navigationType])
+    const firstLoad = key === 'default'
+    if (navigationType === 'POP' && !firstLoad) return
+    if (!firstLoad) jumpToTop()
+    if (hash) scrollToSection(hash.slice(1))
+  }, [pathname, hash, key, navigationType])
 
   // Links from the one-page site (abdulmajid.uz/#contact) open the page itself.
   useEffect(() => {
@@ -127,6 +132,12 @@ function NotFoundRoute() {
   )
 }
 
+/** Keeps the hash: /links#vodiy must still land on the Vodiy card. */
+function LegacyRedirect({ to }: { to: string }) {
+  const { hash } = useLocation()
+  return <Navigate to={{ pathname: to, hash }} replace />
+}
+
 export default function App() {
   return (
     <Routes>
@@ -148,7 +159,7 @@ export default function App() {
         <Route key={`lab-${lang}`} path={pathFor('lab', lang)} element={<LabRoute lang={lang} />} />
       ))}
       {Object.entries(LEGACY_PATHS).map(([from, to]) => (
-        <Route key={from} path={from} element={<Navigate to={to} replace />} />
+        <Route key={from} path={from} element={<LegacyRedirect to={to} />} />
       ))}
       <Route element={<NotFoundRoute />}>
         <Route path="*" element={<NotFound />} />

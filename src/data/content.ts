@@ -1,4 +1,4 @@
-import type { SiteContent } from '@/types'
+import type { ClosedTest, SiteContent } from '@/types'
 
 /**
  * Single source of truth for everything personal on the site.
@@ -15,6 +15,12 @@ import type { SiteContent } from '@/types'
  */
 // Har loyihaning to'liq tavsifi profil reposida yuritiladi — kartada qisqasi.
 const DOCS = 'https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/docs'
+// Yopiq testga kirish: avval guruh, keyin opt-in, keyin oʻrnatish.
+const closedTest = (packageId: string): ClosedTest => ({
+  group: 'https://groups.google.com/g/mobile-testers-app',
+  optIn: `https://play.google.com/apps/testing/${packageId}`,
+  install: `https://play.google.com/store/apps/details?id=${packageId}`,
+})
 const CASES = 'https://github.com/Abdulmajidkhan007/Abdulmajidkhan007/blob/main/case-studies'
 
 export const content: SiteContent = {
@@ -107,6 +113,12 @@ export const content: SiteContent = {
       // Private repo: no code link, only the case study.
       details: `${DOCS}/KEYS-ATOYO.md`,
       year: 2026,
+      demo: 'https://nafisoft.uz/demo-atoyo.html',
+      links: {
+        category: 'services',
+        brief: { uz: 'Santexnika doʻkoni tizimi: sayt, ilova, bot va ombor. Namuna maʼlumotli demosini ochib koʻring.', en: 'A plumbing store system: site, app, bot and stock. Open the demo with sample data.', ru: 'Система магазина сантехники: сайт, приложение, бот и склад. Откройте демо с тестовыми данными.' },
+        badge: { uz: 'Toʻxtatilgan', en: 'Stopped', ru: 'Остановлен' },
+      },
       featured: true,
     },
     {
@@ -125,6 +137,11 @@ export const content: SiteContent = {
       live: 'https://memory.nafisoft.uz',
       app: 'https://play.google.com/store/apps/details?id=uz.nafi.memorygame',
       year: 2026,
+      noIos: true,
+      links: {
+        category: 'games',
+        brief: { uz: 'Xotira oʻyini: bir xil juft kartalarni toping. Telefonda yoki brauzerda.', en: 'A memory game: find the matching pairs. On your phone or in the browser.', ru: 'Игра на память: находите одинаковые пары. На телефоне или в браузере.' },
+      },
     },
     {
       id: 'vodiy',
@@ -142,6 +159,12 @@ export const content: SiteContent = {
       live: 'https://vodiy.nafisoft.uz',
       video: 'https://youtu.be/W6MZWABv5EY',
       year: 2026,
+      closedTest: closedTest('uz.nafi.vodiy'),
+      telegramBot: 'https://t.me/VodiyGameBot',
+      links: {
+        category: 'games',
+        brief: { uz: 'Qoʻqon haqida onlayn 3D oʻyin: bozorda savdolashing, taksi haydang, odamlar sizni eslab qoladi.', en: 'An online 3D game about Kokand: haggle at the bazaar, drive a taxi, and people remember what you did.', ru: 'Онлайн 3D-игра о Коканде: торгуйтесь на базаре, водите такси, а жители запоминают ваши поступки.' },
+      },
     },
     {
       id: 'savdo-crm',
@@ -174,6 +197,12 @@ export const content: SiteContent = {
       live: 'https://lahza-app.uz',
       details: `${CASES}/lahza.md`,
       year: 2026,
+      closedTest: closedTest('uz.nafi.lahza'),
+      links: {
+        category: 'apps',
+        brief: { uz: 'Rasm va qisqa videolarni ulashadigan ijtimoiy ilova.', en: 'A social app for sharing photos and short videos.', ru: 'Социальное приложение для фото и коротких видео.' },
+        badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
+      },
     },
     {
       id: 'gashtak',
@@ -191,6 +220,11 @@ export const content: SiteContent = {
       live: 'https://gashtak-app.uz',
       details: `${CASES}/gashtak.md`,
       year: 2026,
+      links: {
+        category: 'apps',
+        brief: { uz: 'Oʻzbekcha messenjer: yozishmalar, guruhlar va kanallar.', en: 'An Uzbek messenger: chats, groups and channels.', ru: 'Узбекский мессенджер: чаты, группы и каналы.' },
+        badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
+      },
     },
     {
       id: 'hamyon',
@@ -225,6 +259,10 @@ export const content: SiteContent = {
       live: 'https://organick-e1c5a.web.app',
       details: `${DOCS}/organick_org.md`,
       year: 2026,
+      links: {
+        category: 'services',
+        brief: { uz: 'Organik oziq-ovqat doʻkoni: katalog, savat va admin panel, uch tilda.', en: 'An organic food store: catalog, cart and admin panel in three languages.', ru: 'Магазин органических продуктов: каталог, корзина и админ-панель на трёх языках.' },
+      },
     },
     {
       id: 'kidswear',
@@ -241,6 +279,11 @@ export const content: SiteContent = {
       image: '/images/projects/kidswear.svg',
       live: 'https://kidswear.nafisoft.uz',
       year: 2026,
+      links: {
+        category: 'services',
+        brief: { uz: 'Bolalar kiyimi doʻkoni. Katalog hali toʻldirilmoqda.', en: 'A kids’ clothing store. The catalog is still being filled.', ru: 'Магазин детской одежды. Каталог ещё наполняется.' },
+        badge: { uz: 'Qurilmoqda', en: 'In development', ru: 'В разработке' },
+      },
     },
     {
       id: 'telegram-bots',
@@ -272,6 +315,11 @@ export const content: SiteContent = {
       image: '/images/projects/project-5.svg',
       repo: 'https://github.com/nurulloh-coder-dev/learning-center-front',
       year: 2026,
+      live: 'https://alia.uz',
+      links: {
+        category: 'services',
+        brief: { uz: 'Oʻquv markazlari uchun CRM. Jamoaviy loyiha, men frontend qismidaman.', en: 'A CRM for training centers. A team project; I work on the frontend.', ru: 'CRM для учебных центров. Командный проект, я отвечаю за фронтенд.' },
+      },
     },
     {
       id: 'uzbek-tg',
@@ -453,84 +501,31 @@ export const content: SiteContent = {
     },
   ],
 
-  /** The /havolalar page: every public link, grouped, with a line on what it does. */
-  links: [
+  /**
+   * The contact half of /havolalar, in the order it is shown. A group without
+   * items stays hidden, so an account appears here once it exists.
+   */
+  contacts: [
     {
-      id: 'games',
-      title: { uz: 'Oʻyinlar', en: 'Games', ru: 'Игры' },
+      id: 'personal',
+      title: { uz: 'Menga yozing', en: 'Write to me', ru: 'Напишите мне' },
       items: [
+        { title: 'Telefon', href: 'tel:+998908545603', label: '+998 90 854 56 03' },
+        { title: 'Telegram', href: 'https://t.me/abdulmajid_sharipov', label: '@abdulmajid_sharipov', footer: true },
         {
-          title: 'Vodiy: Tirik Shahar',
-          href: 'https://vodiy.nafisoft.uz',
-          label: 'vodiy.nafisoft.uz',
-          description: { uz: 'Qoʻqon haqida onlayn 3D oʻyin: bozorda savdolashing, taksi haydang, odamlar sizni eslab qoladi. Brauzerda oʻynaladi.', en: 'An online 3D game about Kokand: haggle at the bazaar, drive a taxi, and people remember what you did. Plays in the browser.', ru: 'Онлайн 3D-игра о Коканде: торгуйтесь на базаре, водите такси, а жители запоминают ваши поступки. Играется в браузере.' },
-          badge: { uz: 'Yopiq sinovda', en: 'Closed testing', ru: 'Закрытый тест' },
-        },
-        {
-          title: 'Vodiy treyleri',
-          href: 'https://youtu.be/W6MZWABv5EY',
-          label: 'YouTube',
-          description: { uz: 'Oʻyin qanday koʻrinishini 53 soniyada koʻring.', en: 'See what the game looks like in 53 seconds.', ru: 'Посмотрите, как выглядит игра, за 53 секунды.' },
-        },
-        {
-          title: 'Memory Game (Android)',
-          href: 'https://play.google.com/store/apps/details?id=uz.nafi.memorygame',
-          label: 'Google Play',
-          description: { uz: 'Xotira oʻyini: bir xil juft kartalarni toping. Google Playdan oʻrnating.', en: 'A memory game: find the matching pairs. Install it from Google Play.', ru: 'Игра на память: находите одинаковые пары. Установка из Google Play.' },
-        },
-        {
-          title: 'Memory Game (Web)',
-          href: 'https://memory.nafisoft.uz',
-          label: 'memory.nafisoft.uz',
-          description: { uz: 'Oʻsha oʻyinning brauzer nusxasi, oʻrnatish shart emas.', en: 'The same game in the browser, nothing to install.', ru: 'Та же игра в браузере, без установки.' },
+          title: 'Telegram blog',
+          href: 'https://t.me/AbdulmajidSharipov',
+          label: '@AbdulmajidSharipov',
+          description: { uz: 'IT, AI va shaxsiy fikrlar.', en: 'IT, AI and personal notes.', ru: 'IT, AI и личные заметки.' },
         },
       ],
     },
     {
-      id: 'apps',
-      title: { uz: 'Ilovalar va xizmatlar', en: 'Apps and services', ru: 'Приложения и сервисы' },
+      id: 'brand',
+      title: { uz: 'Brendim: NafiSoft', en: 'My brand: NafiSoft', ru: 'Мой бренд: NafiSoft' },
       items: [
         {
-          title: 'Gashtak',
-          href: 'https://gashtak-app.uz',
-          label: 'gashtak-app.uz',
-          description: { uz: 'Oʻzbekcha messenjer: yozishmalar, guruhlar va kanallar.', en: 'An Uzbek messenger: chats, groups and channels.', ru: 'Узбекский мессенджер: чаты, группы и каналы.' },
-          badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
-        },
-        {
-          title: 'Lahza',
-          href: 'https://lahza-app.uz',
-          label: 'lahza-app.uz',
-          description: { uz: 'Rasm va qisqa videolarni ulashadigan ijtimoiy ilova.', en: 'A social app for sharing photos and short videos.', ru: 'Социальное приложение для фото и коротких видео.' },
-          badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
-        },
-        {
-          title: 'ALIA',
-          href: 'https://alia.uz',
-          label: 'alia.uz',
-          description: { uz: 'Oʻquv markazlari uchun CRM. Jamoaviy loyiha, men frontend qismidaman.', en: 'A CRM for training centers. A team project; I work on the frontend.', ru: 'CRM для учебных центров. Командный проект, я отвечаю за фронтенд.' },
-        },
-        {
-          title: 'Organick',
-          href: 'https://organick-e1c5a.web.app',
-          label: 'organick-e1c5a.web.app',
-          description: { uz: 'Organik oziq-ovqat doʻkoni: katalog, savat va admin panel, uch tilda.', en: 'An organic food store: catalog, cart and admin panel in three languages.', ru: 'Магазин органических продуктов: каталог, корзина и админ-панель на трёх языках.' },
-        },
-        {
-          title: 'KidsWear',
-          href: 'https://kidswear.nafisoft.uz',
-          label: 'kidswear.nafisoft.uz',
-          description: { uz: 'Bolalar kiyimi doʻkoni. Katalog hali toʻldirilmoqda.', en: 'A kids’ clothing store. The catalog is still being filled.', ru: 'Магазин детской одежды. Каталог ещё наполняется.' },
-          badge: { uz: 'Qurilmoqda', en: 'In development', ru: 'В разработке' },
-        },
-      ],
-    },
-    {
-      id: 'order',
-      title: { uz: 'Dastur buyurtma qilish', en: 'Order software', ru: 'Заказать разработку' },
-      items: [
-        {
-          title: 'NafiSoft',
+          title: 'nafisoft.uz',
           href: 'https://nafisoft.uz',
           label: 'nafisoft.uz',
           description: { uz: 'Doʻkon va biznes uchun sayt, Telegram bot va ilova: xizmatlar va namunalar.', en: 'Websites, Telegram bots and apps for shops and businesses: services and samples.', ru: 'Сайты, Telegram-боты и приложения для магазинов и бизнеса: услуги и примеры.' },
@@ -538,40 +533,43 @@ export const content: SiteContent = {
         {
           title: 'NafiSoft Telegram',
           href: 'https://t.me/NafiSoftUz',
-          label: 't.me/NafiSoftUz',
+          label: '@NafiSoftUz',
           description: { uz: 'Xizmatlar va yangi ishlar haqida kanal.', en: 'A channel about the services and new work.', ru: 'Канал об услугах и новых работах.' },
         },
       ],
     },
     {
-      id: 'follow',
-      title: { uz: 'Kuzatib boring', en: 'Follow', ru: 'Подписаться' },
+      id: 'social',
+      title: { uz: 'Ijtimoiy tarmoqlar', en: 'Social networks', ru: 'Социальные сети' },
       items: [
         {
           title: 'YouTube',
           href: 'https://www.youtube.com/@AbdulmajidkhanUz',
           label: '@AbdulmajidkhanUz',
           description: { uz: 'Oʻyin va ilovalarni qanday qurayotganim haqida videolar.', en: 'Videos on how I build games and apps.', ru: 'Видео о том, как я делаю игры и приложения.' },
-        },
-        {
-          title: 'Telegram blog',
-          href: 'https://t.me/AbdulmajidSharipov',
-          label: 't.me/AbdulmajidSharipov',
-          description: { uz: 'IT, AI va shaxsiy fikrlar.', en: 'IT, AI and personal notes.', ru: 'IT, AI и личные заметки.' },
-        },
-        {
-          title: 'GitHub',
-          href: 'https://github.com/Abdulmajidkhan007',
-          label: 'github.com/Abdulmajidkhan007',
-          description: { uz: 'Ochiq kodli loyihalarim.', en: 'My open-source projects.', ru: 'Мои проекты с открытым кодом.' },
+          footer: true,
         },
         {
           title: 'LinkedIn',
           href: 'https://linkedin.com/in/abdulmajid-sharipov-profile',
           label: '/in/abdulmajid-sharipov-profile',
           description: { uz: 'Ish tajribam va kasbiy aloqa.', en: 'Work experience and professional contact.', ru: 'Опыт работы и деловые контакты.' },
+          footer: true,
+        },
+        {
+          title: 'GitHub',
+          href: 'https://github.com/Abdulmajidkhan007',
+          label: 'github.com/Abdulmajidkhan007',
+          description: { uz: 'Ochiq kodli loyihalarim.', en: 'My open-source projects.', ru: 'Мои проекты с открытым кодом.' },
+          footer: true,
         },
       ],
+    },
+    {
+      // Gashtak and Lahza usernames go here once the accounts are open.
+      id: 'own-apps',
+      title: { uz: 'Meni oʻz ilovalarimdan toping', en: 'Find me in my own apps', ru: 'Найдите меня в моих приложениях' },
+      items: [],
     },
   ],
 }

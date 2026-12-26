@@ -173,8 +173,28 @@ export const ru: Dictionary = {
   links: {
     eyebrow: 'Ссылки',
     title: 'Всё в одном месте',
-    subtitle: 'Коротко о том, что делает каждая ссылка.',
+    subtitle: 'Сначала проекты, ниже контакты. Все ссылки проекта на одной карточке.',
     all: 'Все ссылки',
+    projects: 'Проекты',
+    contact: 'Контакты',
+    more: 'Другие сети и контакты',
+    categories: {
+      games: 'Игры',
+      apps: 'Приложения',
+      services: 'Сервисы',
+    },
+    web: 'Веб',
+    play: 'Google Play',
+    bot: 'Telegram-бот',
+    demo: 'Демо',
+    noIos: 'iOS пока нет',
+    closedTest: 'Приложение на закрытом тесте',
+    testSteps: {
+      group: 'Вступите в группу тестеров',
+      optIn: 'Нажмите «Become a tester»',
+      install: 'Установите из Google Play',
+    },
+    testNote: 'На всех трёх шагах используйте Google-аккаунт вашего телефона.',
   },
 
   footer: {

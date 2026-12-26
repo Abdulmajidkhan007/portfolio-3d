@@ -173,8 +173,28 @@ export const uz = {
   links: {
     eyebrow: 'Havolalar',
     title: 'Hammasi bir joyda',
-    subtitle: 'Qaysi havola nima qilishi bir qatorda yozilgan.',
+    subtitle: 'Avval loyihalar, pastda aloqa. Har loyihaning hamma havolasi bitta kartada.',
     all: 'Barcha havolalar',
+    projects: 'Loyihalar',
+    contact: 'Aloqa',
+    more: 'Boshqa tarmoqlar va aloqa',
+    categories: {
+      games: 'Oʻyinlar',
+      apps: 'Ilovalar',
+      services: 'Xizmatlar',
+    },
+    web: 'Veb',
+    play: 'Play Market',
+    bot: 'Telegram bot',
+    demo: 'Demo',
+    noIos: 'iOS hozircha yoʻq',
+    closedTest: 'Ilova yopiq testda',
+    testSteps: {
+      group: 'Testerlar guruhiga qoʻshiling',
+      optIn: '«Become a tester» ni bosing',
+      install: 'Play Marketdan oʻrnating',
+    },
+    testNote: 'Uchala qadamda ham telefoningizdagi Google akkaunt boʻlsin.',
   },
 
   footer: {
