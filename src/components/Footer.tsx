@@ -12,9 +12,9 @@ export default function Footer() {
     <footer className="relative border-t border-line bg-bg-soft">
       <div className="section-shell flex flex-col gap-8 py-12 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="font-display text-lg font-bold">
-            <span className="neon-text">A</span>
-            <span className="text-ink">.Sharipov</span>
+          <p className="flex items-center gap-2.5 font-display text-lg font-bold">
+            <img src="/favicon.svg" width={32} height={32} alt="" />
+            <span className="text-ink">A.Sharipov</span>
           </p>
           <p className="mt-2 max-w-xs text-sm text-muted">{t.footer.tagline}</p>
         </div>
