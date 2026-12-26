@@ -97,6 +97,9 @@ export const LEGACY_PATHS: Readonly<Record<string, string>> = {
   '/links': pathFor('links', 'uz'),
 }
 
+/** Id of the contact half of the links page: `/links#aloqa`. Projects use their own id. */
+export const CONTACT_ANCHOR = 'aloqa'
+
 /** `/#contact` style links from the one-page site. */
 export function pageFromLegacyHash(hash: string): SectionPage | null {
   const id = hash.replace(/^#/, '').toLowerCase()

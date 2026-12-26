@@ -59,10 +59,11 @@ export default function Navbar() {
           <Link
             to={pathFor('home', lang)}
             onClick={closeMenu}
-            className="font-display text-lg font-bold tracking-tight"
+            className="flex shrink-0 items-center gap-2.5 font-display text-lg font-bold tracking-tight"
           >
-            <span className="neon-text">A</span>
-            <span className="text-ink">.Sharipov</span>
+            <img src="/favicon.svg" width={32} height={32} alt="" />
+            {/* Phones and small laptops have room for the mark only. */}
+            <span className="sr-only text-ink sm:not-sr-only lg:sr-only xl:not-sr-only">A.Sharipov</span>
           </Link>
 
           <ul className="hidden items-center gap-1 lg:flex">
@@ -72,7 +73,7 @@ export default function Navbar() {
                   to={link.to}
                   aria-current={active === link.id ? 'page' : undefined}
                   className={cn(
-                    'relative block rounded-full px-4 py-2 text-sm transition-colors',
+                    'relative block rounded-full px-3 py-2 text-sm transition-colors',
                     active === link.id ? 'text-neon' : 'text-muted hover:text-ink',
                   )}
                 >
