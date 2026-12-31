@@ -79,7 +79,6 @@ export const en: Dictionary = {
   work: {
     eyebrow: 'Work',
     title: 'Selected work',
-    role: 'My role',
     open: 'Open',
     tech: 'Technologies',
     all: 'All projects',
@@ -87,10 +86,10 @@ export const en: Dictionary = {
     ctaBody: 'Tell me what you need and I will reply within 24 hours.',
     ctaLink: 'Contact',
     items: [
-      { id: 'vodiy', status: 'Closed testing', result: 'A 3D game about Kokand that opens in the browser, nothing to install.', role: 'Game, server and Android app' },
-      { id: 'memory-game', status: 'On Google Play', result: 'One game engine runs both in the browser and in the Android app.', role: 'App, server and the Google Play release' },
-      { id: 'lahza', status: 'On Google Play', result: 'An app for sharing photos and short videos, taken all the way to Google Play.', role: 'Mobile app, web and admin panel' },
-      { id: 'gashtak', status: 'Beta', result: 'An Uzbek messenger on its own server: chats, channels and voice calls.', role: 'Server, web, desktop and Android' },
+      { id: 'vodiy', status: 'Closed testing', result: 'A 3D game about Kokand that opens in the browser, nothing to install.' },
+      { id: 'memory-game', status: 'On Google Play', result: 'The web and Android apps share one game engine, with their own backend behind them.' },
+      { id: 'lahza', status: 'On Google Play', result: 'For sharing photos and short videos: an Android app, website, admin panel and backend.' },
+      { id: 'gashtak', status: 'Closed testing', result: 'An Uzbek messenger: chats, channels and voice calls. Web, desktop, Android and its own backend.' },
     ],
   },
 

@@ -68,9 +68,9 @@ export const content: SiteContent = {
   about: {
     bio: {
       uz: [
-        'React va TypeScript asosida toza, qayta ishlatiluvchi va miqyoslanuvchi veb-ilovalar yarataman: frontend, React Native mobil ilova va Node.js/NestJS + PostgreSQL backend. Komponentlar arxitekturasi, holatni boshqarish va API dizayni kundalik ishim.',
+        'React va TypeScript asosida toza, qayta ishlatiluvchi va miqyoslanuvchi veb-ilovalar ishlab chiqaman: frontend, React Native mobil ilova va Node.js/NestJS + PostgreSQL backend. Komponentlar arxitekturasi, holatni boshqarish va API dizayni kundalik ishim.',
         'TailwindCSS, MUI va Bootstrap yordamida piksel darajasida aniq responsiv interfeyslar; Framer Motion va GSAP bilan silliq animatsiyalar. Soʻnggi loyihalarimda React Native va Three.js ham qoʻshildi.',
-        'Real vaqt rejimidagi ilovalar, autentifikatsiya tizimlari va admin panellarni noldan toʻliq ishlab chiqqanman. Performans va kod sifatiga alohida eʼtibor beraman.',
+        'Real vaqt rejimidagi ilovalar, autentifikatsiya tizimlari va admin panellarni noldan toʻliq ishlab chiqqanman. Ilovaning tez ishlashiga va kod sifatiga alohida eʼtibor beraman.',
       ],
       en: [
         'I build clean, reusable and scalable applications on React and TypeScript: the frontend, React Native mobile apps and Node.js/NestJS + PostgreSQL backends. Component architecture, state management and API design are my daily work.',
@@ -106,7 +106,7 @@ export const content: SiteContent = {
         ru: 'E-commerce для магазина сантехники в Коканде: сайт, Android-приложение, десктоп, iOS (PWA), Telegram-бот, админ-панель и TV-экран в магазине на одной базе. AI: анализ фото и карточки каталога через Gemini, описания через Anthropic, перевод uz→en/ru. Склад и отчёты, оптовый кабинет, импорт из Excel. ~500 товаров, использовался в магазине; остановлен в октябре 2026.',
       },
       category: 'web',
-      kinds: [{ uz: 'Sayt', en: 'Site', ru: 'Сайт' }, { uz: 'Ilova', en: 'App', ru: 'Приложение' }, { uz: 'Bot', en: 'Bot', ru: 'Бот' }, { uz: 'Admin panel', en: 'Admin panel', ru: 'Админ-панель' }, { uz: 'TV ekran', en: 'TV screen', ru: 'TV-экран' }, { uz: 'Toʻxtatilgan', en: 'Stopped', ru: 'Остановлен' }],
+      kinds: [{ uz: 'Sayt', en: 'Site', ru: 'Сайт' }, { uz: 'Ilova', en: 'App', ru: 'Приложение' }, { uz: 'Bot', en: 'Bot', ru: 'Бот' }, { uz: 'Admin panel', en: 'Admin panel', ru: 'Админ-панель' }, { uz: 'TV ekran', en: 'TV screen', ru: 'TV-экран' }, { uz: 'AI', en: 'AI', ru: 'AI' }, { uz: 'Toʻxtatilgan', en: 'Stopped', ru: 'Остановлен' }],
       tags: ['Next.js 16', 'React Native', 'Firebase', 'Gemini', 'Anthropic'],
       image: '/images/projects/project-1.svg',
       imageHd: '/images/projects/project-1.webp',
@@ -116,7 +116,7 @@ export const content: SiteContent = {
       demo: 'https://nafisoft.uz/demo-atoyo.html',
       links: {
         category: 'services',
-        brief: { uz: 'Santexnika doʻkoni tizimi: sayt, ilova, bot va ombor. Namuna maʼlumotli demosini ochib koʻring.', en: 'A plumbing store system: site, app, bot and stock. Open the demo with sample data.', ru: 'Система магазина сантехники: сайт, приложение, бот и склад. Откройте демо с тестовыми данными.' },
+        brief: { uz: 'Santexnika doʻkoni tizimi: sayt, ilova, bot, ombor va mahsulot rasmini taniydigan AI. Namuna maʼlumotli demosini ochib koʻring.', en: 'A plumbing store system: site, app, bot, stock and AI that recognises product photos. Open the demo with sample data.', ru: 'Система магазина сантехники: сайт, приложение, бот, склад и AI, который распознаёт фото товаров. Откройте демо с тестовыми данными.' },
         badge: { uz: 'Toʻxtatilgan', en: 'Stopped', ru: 'Остановлен' },
       },
       featured: true,
@@ -192,7 +192,7 @@ export const content: SiteContent = {
       },
       category: 'mobile',
       kinds: [{ uz: 'Ilova', en: 'App', ru: 'Приложение' }, { uz: 'Veb', en: 'Web', ru: 'Веб' }, { uz: 'Admin panel', en: 'Admin panel', ru: 'Админ-панель' }, { uz: 'Google Play', en: 'Google Play', ru: 'Google Play' }],
-      tags: ['React Native', 'TanStack Query', 'Zustand', 'Firebase'],
+      tags: ['React Native', 'TanStack Query', 'Zustand', 'NestJS', 'PostgreSQL'],
       image: '/images/projects/shots/lahza.webp',
       live: 'https://lahza-app.uz',
       app: 'https://play.google.com/store/apps/details?id=uz.nafi.lahza',
@@ -208,21 +208,21 @@ export const content: SiteContent = {
       private: true,
       title: 'Gashtak',
       description: {
-        uz: 'Oʻzbek tilidagi messenjer: chat, guruh, kanal va ovozli qoʻngʻiroq. Veb, desktop va Android (beta). Oʻz serverida, real vaqt (Socket.IO) va WebRTC qoʻngʻiroqlar.',
-        en: 'An Uzbek-language messenger: chats, groups, channels and voice calls. Web, desktop and Android (beta). Self-hosted, real-time (Socket.IO) and WebRTC calls.',
-        ru: 'Мессенджер на узбекском языке: чаты, группы, каналы и голосовые звонки. Веб, десктоп и Android (бета). Свой сервер, реальное время (Socket.IO) и звонки через WebRTC.',
+        uz: 'Oʻzbek tilidagi messenjer: chat, guruh, kanal va ovozli qoʻngʻiroq. Veb, desktop va Android (yopiq testda). Oʻz serverida, real vaqt (Socket.IO) va WebRTC qoʻngʻiroqlar.',
+        en: 'An Uzbek-language messenger: chats, groups, channels and voice calls. Web, desktop and Android (closed testing). Self-hosted, real-time (Socket.IO) and WebRTC calls.',
+        ru: 'Мессенджер на узбекском языке: чаты, группы, каналы и голосовые звонки. Веб, десктоп и Android (закрытый тест). Свой сервер, реальное время (Socket.IO) и звонки через WebRTC.',
       },
       category: 'web',
-      kinds: [{ uz: 'Veb', en: 'Web', ru: 'Веб' }, { uz: 'Desktop', en: 'Desktop', ru: 'Десктоп' }, { uz: 'Android (beta)', en: 'Android (beta)', ru: 'Android (бета)' }],
+      kinds: [{ uz: 'Veb', en: 'Web', ru: 'Веб' }, { uz: 'Desktop', en: 'Desktop', ru: 'Десктоп' }, { uz: 'Android (yopiq testda)', en: 'Android (closed testing)', ru: 'Android (закрытый тест)' }],
       tags: ['NestJS', 'PostgreSQL', 'Socket.IO', 'WebRTC', 'React 19', 'Electron', 'React Native'],
       image: '/images/projects/shots/gashtak.webp',
       live: 'https://gashtak-app.uz',
+      closedTest: closedTest('uz.nafi.gashtak'),
       details: `${CASES}/gashtak.md`,
       year: 2026,
       links: {
         category: 'apps',
         brief: { uz: 'Oʻzbekcha messenjer: yozishmalar, guruhlar va kanallar.', en: 'An Uzbek messenger: chats, groups and channels.', ru: 'Узбекский мессенджер: чаты, группы и каналы.' },
-        badge: { uz: 'Ishlab chiqilmoqda', en: 'In development', ru: 'В разработке' },
       },
     },
     {

@@ -78,7 +78,6 @@ export const uz = {
   work: {
     eyebrow: 'Ishlar',
     title: 'Tanlangan ishlar',
-    role: 'Mening rolim',
     open: 'Ochish',
     tech: 'Texnologiyalar',
     all: 'Barcha loyihalar',
@@ -86,10 +85,10 @@ export const uz = {
     ctaBody: 'Nima kerakligini yozing, 24 soat ichida javob beraman.',
     ctaLink: 'Bogʻlanish',
     items: [
-      { id: 'vodiy', status: 'Yopiq sinovda', result: 'Qoʻqon haqidagi 3D oʻyin brauzerda, oʻrnatmasdan ochiladi.', role: 'Oʻyin, server va Android ilova' },
-      { id: 'memory-game', status: 'Google Playda', result: 'Bitta oʻyin dvigateli ham brauzerda, ham Android ilovada ishlaydi.', role: 'Ilova, server va Google Playga chiqarish' },
-      { id: 'lahza', status: 'Google Playda', result: 'Rasm va qisqa video ulashadigan ilova Google Playgacha yetkazildi.', role: 'Mobil ilova, veb va admin panel' },
-      { id: 'gashtak', status: 'Beta', result: 'Oʻzbekcha messenjer oʻz serverida ishlaydi: chat, kanal va ovozli qoʻngʻiroq.', role: 'Server, veb, desktop va Android' },
+      { id: 'vodiy', status: 'Yopiq testda', result: 'Qoʻqon haqidagi 3D oʻyin brauzerda, oʻrnatmasdan ochiladi.' },
+      { id: 'memory-game', status: 'Google Playda', result: 'Veb va Android ilova bitta oʻyin dvigatelida ishlaydi, orqasida oʻz backendi bor.' },
+      { id: 'lahza', status: 'Google Playda', result: 'Rasm va qisqa video ulashish uchun: Android ilova, sayt, admin panel va backend.' },
+      { id: 'gashtak', status: 'Yopiq testda', result: 'Oʻzbekcha messenjer: chat, kanal va ovozli qoʻngʻiroq. Veb, desktop, Android va oʻz backendi.' },
     ],
   },
 
