@@ -6,7 +6,7 @@ import { pathFor } from '@/routes'
 /** Home page: a few real projects, so a visitor sees work without leaving the page. */
 export default function FeaturedWork() {
   const { t, lang } = useLanguage()
-  const { eyebrow, title, items, role, open, tech, all, ctaTitle, ctaBody, ctaLink } = t.work
+  const { eyebrow, title, items, open, tech, all, ctaTitle, ctaBody, ctaLink } = t.work
 
   const cards = items.flatMap((item) => {
     const project = content.projects.find(({ id }) => id === item.id)
@@ -27,7 +27,7 @@ export default function FeaturedWork() {
         </div>
 
         <ul className="mt-10 grid gap-6 md:grid-cols-2">
-          {cards.map(({ project, live, status, result, role: myRole }) => (
+          {cards.map(({ project, live, status, result }) => (
             <li key={project.id} className="glass flex flex-col overflow-hidden rounded-2xl border border-line">
               <a href={live} target="_blank" rel="noreferrer noopener" className="group block">
                 {/* Browser window: dots and the real address. */}
@@ -61,9 +61,6 @@ export default function FeaturedWork() {
                   </span>
                 </div>
                 <p className="mt-3 leading-relaxed text-ink">{result}</p>
-                <p className="mt-2 text-sm text-muted">
-                  {role}: {myRole}
-                </p>
                 <div className="mt-auto flex flex-wrap items-start justify-between gap-x-6 gap-y-2 pt-4">
                   <details className="text-sm text-muted">
                     <summary className="cursor-pointer py-1 hover:text-ink">{tech}</summary>

@@ -132,7 +132,7 @@ export default function Contact() {
           align="center"
         />
 
-        <div className="mt-14 grid gap-8 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="mt-14 grid grid-cols-[minmax(0,1fr)] gap-8 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="glass relative overflow-hidden rounded-3xl p-6 sm:p-8">
             <AnimatePresence mode="wait">
               {status === 'success' ? (
