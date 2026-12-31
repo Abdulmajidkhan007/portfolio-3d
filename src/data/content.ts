@@ -155,7 +155,7 @@ export const content: SiteContent = {
       category: '3d',
       kinds: [{ uz: 'Oʻyin', en: 'Game', ru: 'Игра' }, { uz: 'Veb', en: 'Web', ru: 'Веб' }, { uz: 'Yopiq sinovda', en: 'Closed testing', ru: 'Закрытый тест' }],
       tags: ['3D', 'Web', 'Android', 'Telegram'],
-      image: '/images/projects/vodiy.svg',
+      image: '/images/projects/shots/vodiy.webp',
       live: 'https://vodiy.nafisoft.uz',
       video: 'https://youtu.be/W6MZWABv5EY',
       year: 2026,
