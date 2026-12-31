@@ -76,6 +76,24 @@ export const en: Dictionary = {
     available: 'Open to offers',
   },
 
+  work: {
+    eyebrow: 'Work',
+    title: 'Selected work',
+    role: 'My role',
+    open: 'Open',
+    tech: 'Technologies',
+    all: 'All projects',
+    ctaTitle: 'Have a task? Let’s talk',
+    ctaBody: 'Tell me what you need and I will reply within 24 hours.',
+    ctaLink: 'Contact',
+    items: [
+      { id: 'vodiy', status: 'Closed testing', result: 'A 3D game about Kokand that opens in the browser, nothing to install.', role: 'Game, server and Android app' },
+      { id: 'memory-game', status: 'On Google Play', result: 'One game engine runs both in the browser and in the Android app.', role: 'App, server and the Google Play release' },
+      { id: 'lahza', status: 'On Google Play', result: 'An app for sharing photos and short videos, taken all the way to Google Play.', role: 'Mobile app, web and admin panel' },
+      { id: 'gashtak', status: 'Beta', result: 'An Uzbek messenger on its own server: chats, channels and voice calls.', role: 'Server, web, desktop and Android' },
+    ],
+  },
+
   principles: {
     eyebrow: 'Principles',
     title: 'How I work',

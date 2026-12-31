@@ -75,6 +75,24 @@ export const uz = {
     available: 'Ish takliflariga ochiqman',
   },
 
+  work: {
+    eyebrow: 'Ishlar',
+    title: 'Tanlangan ishlar',
+    role: 'Mening rolim',
+    open: 'Ochish',
+    tech: 'Texnologiyalar',
+    all: 'Barcha loyihalar',
+    ctaTitle: 'Vazifangiz bormi? Gaplashamiz',
+    ctaBody: 'Nima kerakligini yozing, 24 soat ichida javob beraman.',
+    ctaLink: 'Bogʻlanish',
+    items: [
+      { id: 'vodiy', status: 'Yopiq sinovda', result: 'Qoʻqon haqidagi 3D oʻyin brauzerda, oʻrnatmasdan ochiladi.', role: 'Oʻyin, server va Android ilova' },
+      { id: 'memory-game', status: 'Google Playda', result: 'Bitta oʻyin dvigateli ham brauzerda, ham Android ilovada ishlaydi.', role: 'Ilova, server va Google Playga chiqarish' },
+      { id: 'lahza', status: 'Google Playda', result: 'Rasm va qisqa video ulashadigan ilova Google Playgacha yetkazildi.', role: 'Mobil ilova, veb va admin panel' },
+      { id: 'gashtak', status: 'Beta', result: 'Oʻzbekcha messenjer oʻz serverida ishlaydi: chat, kanal va ovozli qoʻngʻiroq.', role: 'Server, veb, desktop va Android' },
+    ],
+  },
+
   principles: {
     eyebrow: 'Tamoyillar',
     title: 'Qanday ishlayman',

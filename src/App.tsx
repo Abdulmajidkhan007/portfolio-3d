@@ -8,6 +8,7 @@ import ScrollProgress from '@/components/ScrollProgress'
 import CustomCursor from '@/components/CustomCursor'
 import LoadingScreen, { introAlreadySeen } from '@/components/LoadingScreen'
 import Hero from '@/components/Hero'
+import FeaturedWork from '@/components/FeaturedWork'
 import Principles from '@/components/Principles'
 import About from '@/components/About'
 import Projects from '@/components/Projects'
@@ -29,6 +30,7 @@ function HomePage() {
   return (
     <>
       <Hero />
+      <FeaturedWork />
       <Principles />
     </>
   )
