@@ -424,7 +424,7 @@ export const content: SiteContent = {
       id: 'exp-alia',
       role: { uz: 'Frontend team lead', en: 'Frontend team lead', ru: 'Frontend team lead' },
       company: 'A.L.I.A. Learning Center',
-      period: { uz: 'Iyun 2026 — hozir', en: 'June 2026 — present', ru: 'Июнь 2026 — сейчас' },
+      period: { uz: 'Avgust 2026 — hozir', en: 'August 2026 — present', ru: 'Август 2026 — сейчас' },
       description: {
         uz: 'Oʻquv markazlari uchun CRM (alia.uz). Butun frontendni JSX dan qatʼiy TypeScriptga oʻtkazdim (repodagi 440+ commitdan 128 tasi meniki). Jamoa uchun kod qoidalari va hujjatlar yozdim, shunda har bir frontend dasturchi bir xil tuzilmada ishlaydi. Ikki bosqichli kirish, developer va super-admin panellari, telefon dublikatini tekshirish va oʻqituvchi KPI ekranlarini yaratdim.',
         en: 'A CRM for training centers (alia.uz). Migrated the whole frontend from JSX to strict TypeScript (128 of the repo\'s 440+ commits are mine). Wrote the team\'s coding rules and docs so every frontend developer follows the same structure. Built two-step login, developer and super-admin panels, duplicate-phone checks and teacher KPI screens.',
